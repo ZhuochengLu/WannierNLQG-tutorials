@@ -43,10 +43,10 @@ $`W_{\mathbf k}`$ selects matched DFT energies within the comparison window and 
 
 ## Environment and calculation routes
 
-Use Julia 1.11 or later, a WannierNLQG 1.2 source checkout, and Python 3.11 or later. The plotting and comparison tools also require the packages and system tools listed in the [repository setup](../../README.md). From the repository root, choose the source explicitly and prepare its matching environment:
+Use Julia 1.11 or later, a WannierNLQG 1.3 source checkout, and Python 3.11 or later. The plotting and comparison tools also require the packages and system tools listed in the [repository setup](../../README.md). From the repository root, choose the source explicitly and prepare its matching environment:
 
 ```bash
-export WN_SOURCE=/path/to/WannierNLQG-v1.2.0
+export WN_SOURCE=/path/to/WannierNLQG-v1.3.0
 julia --project=. scripts/bootstrap.jl "$WN_SOURCE"
 ```
 
@@ -72,7 +72,7 @@ julia --project=.runtime/env "$WN_SOURCE/scripts/wanniernlqg.jl" check .runtime/
 julia --project=.runtime/env "$WN_SOURCE/scripts/wanniernlqg.jl" run .runtime/fe-native/fe_native.toml --records .runtime/fe-native-records
 ```
 
-Use a fresh working and records directory. The output profile requests an H/r model and a Wannierization checkpoint. The output paths in the input are relative to its working copy; check their actual locations and qualification before reuse. The 10 × 10 × 10 native overlap topology and projection labels have been compared against the available source set; this is an input check, not proof that solver trajectories are equivalent. A zero-step trial produced an H/r bundle that the band reader accepted for the 801-point path. That trial had warnings and no established scientific qualification; it is a workflow check, not a converged model.
+Use a fresh working and records directory. The output profile requests an H/r model and a terminal Wannierization checkpoint (`num_dump_cycles = 0`, matching WannierNLQG 1.3.0's terminal-only checkpoint contract). The output paths in the input are relative to its working copy; check their actual locations and qualification before reuse. The 10 × 10 × 10 native overlap topology and projection labels have been compared against the available source set; this is an input check, not proof that solver trajectories are equivalent. A zero-step trial produced an H/r bundle that the band reader accepted for the 801-point path. That trial had warnings and no established scientific qualification; it is a workflow check, not a converged model.
 
 Once the exported H/r bundle is checked, prepare a separate band-path input without changing the path or energy reference:
 

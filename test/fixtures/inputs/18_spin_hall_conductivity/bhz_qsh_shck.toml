@@ -1,0 +1,26 @@
+# Smoke fixture: 2D QSH BHZ single-energy DC spin Hall k-slice (SHCK).
+[model]
+source = "julia"
+identity = "bhz_shc/qsh"
+
+[response.execution]
+fourier_backend = "direct"
+
+[response.sampling]
+kind = "k_slice"
+k_mesh = [8, 8]
+spatial_dimension = 2
+origin = [-0.5, -0.5, 0.0]
+vector_1 = [1.0, 0.0, 0.0]
+vector_2 = [0.0, 1.0, 0.0]
+
+[response.tasks.bhz_qsh_shck]
+kind = "spin_hall_conductivity"
+fermi_energies_ev = [0.0]
+temperature_k = 0.0
+broadening_ev = 0.0
+input_semantics = "defined_finite_model"
+
+[response.tasks.bhz_qsh_shck.observable]
+kind = "kslice"
+component = [1, 2, 3]

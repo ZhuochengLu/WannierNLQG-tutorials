@@ -18,6 +18,7 @@ def check_material_requirements(rows,materials,example_paths):
             value=model.get(field)
             if not value:continue
             logical=Path(os.path.abspath(path.parent/value)).relative_to(ROOT).as_posix()
+            if not logical.startswith('Materials/'):continue
             bindings.add(logical);required.add(logical)
             if field=='seedname':required.update(logical+ext for ext in materials['seed_required_suffixes'])
     assert required=={x['logical_path']for x in materials['requirements']}
@@ -124,7 +125,7 @@ def main():
     assert not any((ROOT/p).exists()for p in ['migration','validation','Manifest.toml'])
     project=tomllib.loads((ROOT/'Project.toml').read_text());assert 'sources'not in project
     rows=json.loads((ROOT/'manifests/current_inputs.json').read_text())
-    assert len(rows)==154 and sum(x['profile']=='reference'for x in rows)==89
+    assert len(rows)==174 and sum(x['profile']=='reference'for x in rows)==102
     for row in rows:
         p=ROOT/row['input'];assert p.is_file(),p
         data=tomllib.loads(p.read_text());assert isinstance(data['response']['tasks'],dict)
@@ -181,5 +182,5 @@ def main():
             p=ROOT/row['path'];assert hashlib.sha256(p.read_bytes()).hexdigest()==row['sha256'],p
     materials=json.loads((ROOT/'manifests/material_requirements.json').read_text())
     check_material_requirements(rows,materials,tomllib.loads((ROOT/'Materials/paths.example.toml').read_text())['paths'])
-    print(f'CURRENT_LAYOUT_PASS chapters=17 inputs=154 selected_recipes={count}')
+    print(f'CURRENT_LAYOUT_PASS chapters=19 inputs=174 selected_recipes={count}')
 if __name__=='__main__':main()

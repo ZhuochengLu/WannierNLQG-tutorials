@@ -1,0 +1,21 @@
+# Self-contained 2D BHZ trivial insulator (m = 2.5 eV): DC spin Hall conductivity scan.
+[model]
+source = "julia"
+identity = "bhz_shc/trivial"
+
+[response.execution]
+fourier_backend = "direct"
+
+[response.sampling]
+kind = "bz_mesh"
+k_mesh = [81, 81]
+spatial_dimension = 2
+
+[response.tasks.bhz_trivial_dc]
+kind = "spin_hall_conductivity"
+fermi_energy_min_ev = -3.0
+fermi_energy_max_ev = 3.0
+fermi_energy_num_points = 121
+temperature_k = 0.0
+broadening_ev = 0.0
+input_semantics = "defined_finite_model"

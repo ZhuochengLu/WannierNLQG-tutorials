@@ -1,0 +1,87 @@
+{
+    "physics_checks": {
+        "trivial_mu0_in_e2_over_h": -1.8124290478886463e-14,
+        "rashba_analytic_in_e2_over_h": 1.7241379310344827,
+        "magnetic_6op_vs_finite_dc_max_abs_S": 1.3528939701666818e-6,
+        "magnetic_6op_vs_finite_ac_max_abs_S": 7.221909489318479e-6,
+        "magnetic_6op_closed_vs_finite_max_abs_S": 1.3552527156068805e-20,
+        "rashba_abs_err": 1.0564116248445998e-9,
+        "rashba_mu0_in_e2_over_h": 1.7241379320908943,
+        "magnetic_6op_ac_ibz_vs_full_max_abs": 1.631940375314535e-19,
+        "qsh_mu0_in_e2_over_h": 2.0000000012254375,
+        "magnetic_6op_dc_ibz_vs_full_max_abs": 5.421010862427522e-20
+    },
+    "cases": {
+        "bhz_magnetic_finite_full": {
+            "wall_seconds": 0.112,
+            "outputs": {
+                "bhz_magnetic_finite_full__bhz_mag_fin_dc__spin_hall_conductivity.dat": "f5f4f2adb256af0c176aaac4a8a0bfc67a1135760536beb91bdc87cab6b911db",
+                "bhz_magnetic_finite_full__bhz_mag_fin_ac__ac_spin_hall_metadata.txt": "508851e5cc4b804c7bce24ed7c664a45028a56c76d566edf742ba4c5dfcea98e",
+                "bhz_magnetic_finite_full__bhz_mag_fin_ac__ac_spin_hall_conductivity.dat": "fddfbb708b37e311fc0d2012a3658907926c2e599ae78c6f813470541e8c1d97",
+                "bhz_magnetic_finite_full__bhz_mag_fin_dc__spin_hall_metadata.txt": "ee3842f32e4406489f56062e121261220ec05f0df913637bd5b6176106e40cb4"
+            }
+        },
+        "bhz_magnetic_6op_full": {
+            "wall_seconds": 4.34,
+            "outputs": {
+                "bhz_magnetic_6op_full__bhz_mag_6op_full_dc__spin_hall_metadata.txt": "4eeea6e0a98044dc083da64ccc3b0335ca5582a54e49ad53f2fc5156d5e7e38f",
+                "bhz_magnetic_6op_full__bhz_mag_6op_full_ac__ac_spin_hall_conductivity.dat": "b3d1edd522d9eb2cacddb3403ce2e4a981f34a0692c175b33502795340329dcd",
+                "bhz_magnetic_6op_full__bhz_mag_6op_full_dc__spin_hall_conductivity.dat": "e1fe66828d66723d4bf81ec315d226c26abc8398e353ed7726a53a3524c9d1d4",
+                "bhz_magnetic_6op_full__bhz_mag_6op_full_ac__ac_spin_hall_metadata.txt": "b03b9291a64f83c1f2b532ec7567b2ed018a907982e9ff2f3eb818e4ec658469"
+            }
+        },
+        "bhz_trivial_dc": {
+            "wall_seconds": 0.078,
+            "outputs": {
+                "bhz_trivial_dc__bhz_trivial_dc__spin_hall_metadata.txt": "51fa8ed415141b87a7283294f5418dca5a9ffce37aebc1a59ef90d14cf2a37a7",
+                "bhz_trivial_dc__bhz_trivial_dc__spin_hall_conductivity.dat": "ebd372ce5bccd7af95aac3d5e3500ac069c015ac0da612ce94bde00ab8fac7df"
+            }
+        },
+        "bhz_qsh_dc": {
+            "wall_seconds": 7.797,
+            "outputs": {
+                "bhz_qsh_dc__bhz_qsh_dc__spin_hall_metadata.txt": "c6c5497ac0f2360f95dbc83dd97a398c632da6212ad6a5592c20324f279c09ab",
+                "bhz_qsh_dc__bhz_qsh_dc__spin_hall_conductivity.dat": "27243a5bab7f54e951e15496826f8c4d07cc767ac28be1dabff87306bde82e16"
+            }
+        },
+        "bhz_magnetic_6op_ibz": {
+            "wall_seconds": 10.624,
+            "outputs": {
+                "bhz_magnetic_6op_ibz__response_symmetry_summary.json": "b8388047fd878e46313026ff7aaad00eaf8891c917c21786bf94cfd4440c15c1",
+                "bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_dc__spin_hall_conductivity.dat": "6414125ce815df08f90aae8ca5643ce8ba29ed8bfe3ee328c4d2048a7499e2d1",
+                "bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_dc__spin_hall_metadata.txt": "0c0f5b15cc91de16af5f5792ac328fbe136171a295ae5522bd04d35736d1b59c",
+                "bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_ac__ac_spin_hall_metadata.txt": "845a1e91aab2a9df8c7336ca9699253cdfe5511b377672470a146016901ede2f",
+                "bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_ac__ac_spin_hall_conductivity.dat": "f2898f72ac41e74780c6c0e45f5bd95d5926f0753f020be84cb83b6581cf9164"
+            }
+        },
+        "bhz_rashba_dc": {
+            "wall_seconds": 0.099,
+            "outputs": {
+                "bhz_rashba_dc__bhz_rashba_dc__spin_hall_metadata.txt": "7a19ecf44e0dbb761c5852f4015d35a0444131e57118e9a6dceb5a2eb106777b",
+                "bhz_rashba_dc__bhz_rashba_dc__spin_hall_conductivity.dat": "b9f1231b58870c403297f417690dee3142356a793ffae36689d1e516d35ed213"
+            }
+        },
+        "bhz_qsh_shck": {
+            "wall_seconds": 1.422,
+            "outputs": {
+                "bhz_qsh_shck__bhz_qsh_shck__spin_hall_conductivity_kslice.dat": "bd0434445524f55ff7f98f1e363af77dddf6e8133b78b8a5d4e8b9bfe8be64c2",
+                "bhz_qsh_shck__bhz_qsh_shck__spin_hall_metadata.txt": "1893e349fdcd6ee108e1a429e4b8bc5a1a96bef65b0a71661a75672d95b68216"
+            }
+        },
+        "bhz_qsh_ac": {
+            "wall_seconds": 0.427,
+            "outputs": {
+                "bhz_qsh_ac__bhz_qsh_ac__ac_spin_hall_conductivity.dat": "5a6406debd67251802e80f865f92ff55139daff45bd9707099554bad405b3dc5",
+                "bhz_qsh_ac__bhz_qsh_ac__ac_spin_hall_metadata.txt": "2161b7f8d51e94e792b979a373d6d079a736e924dc0aca983316d4f687a36cd0"
+            }
+        },
+        "bhz_qsh_acshck": {
+            "wall_seconds": 0.122,
+            "outputs": {
+                "bhz_qsh_acshck__bhz_qsh_acshck__ac_spin_hall_conductivity_kslice.dat": "7f72979fcb8fd9b7115c9a1efa51867b3027af10ba24f49d328adbf941f1550d",
+                "bhz_qsh_acshck__bhz_qsh_acshck__ac_spin_hall_metadata.txt": "908d8c90a7455086e3f4bf2fd958fc6c68abf9c235c2095e6513762cd0366dea"
+            }
+        }
+    },
+    "package_version": "1.3.0"
+}

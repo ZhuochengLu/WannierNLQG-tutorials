@@ -21,6 +21,10 @@ The current THG comparison retains the independently redrawn 122-node approximat
 
 This third-party reference and its contribution to the composite figure are **excluded from the GeS/Fe CC BY 4.0 grant**. The user-approved treatment retains the comparison with citation, figure identification, digitization limitations and this exclusion. No publisher permission is claimed, and the absence of a visible open-license notice is not treated as proof that every extracted factual number needs permission. Applicable terms or exceptions depend on the actual reuse. [Detailed attribution and source links](THIRD_PARTY_REFERENCES.md).
 
+## Open-source Quantum ESPRESSO diamond Si inputs (Chapter 19)
+
+Chapter 19 ([Projectability-disentangled Wannier functions](examples/19_pdwf_disentanglement/README.md)) bundles a compact, pure-numerical open-source diamond Silicon dataset generated with Quantum ESPRESSO 7.6 (LDA Perdew–Zunger norm-conserving pseudopotential `Si.pz-vbc.UPF` with pseudo-atomic wavefunctions, `ecutwfc = 40 Ry`, `a = 10.20 bohr`, `4 × 4 × 4` unshifted Monkhorst–Pack mesh, 16 bands, 8 `Si:s;p` projections via `atom_proj = .true.`). The bundled files (`si.win`, `si.eig`, `si.mmn`, `si.amn`, plus the DFT reference path `dft_si_bands.tsv` and exported Wannier tight-binding models) are self-contained inside `examples/19_pdwf_disentanglement/` and require no external material download, VASP files, or pseudopotential archive.
+
 ## Reproduction and publication boundaries
 
 Each chapter's `reproduce.json` and the [case sources](manifests/material_case_results.json) distinguish actual recomputation from reuse. The source/archive/format changes retain original evidence and failures. Chapter 12's native Wannier model is an output of its separate producer workflow, not a second canonical Fe input. Its five raw same-calculation VASP prerequisites remain user-supplied; VASP programs/source, POTCAR/PP databases, WAVECAR, vaspout.h5 and unrelated raw outputs are not in these response-model assets. User-generated runtime matrices are not classified as prohibited merely because VASP was used upstream; see the [official FAQ](https://vasp.at/info/faq/).

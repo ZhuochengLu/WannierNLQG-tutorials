@@ -1,0 +1,20 @@
+# Smoke fixture: 2D QSH BHZ AC spin Hall conductivity.
+[model]
+source = "julia"
+identity = "bhz_shc/qsh"
+
+[response.execution]
+fourier_backend = "direct"
+
+[response.sampling]
+kind = "bz_mesh"
+k_mesh = [8, 8]
+spatial_dimension = 2
+
+[response.tasks.bhz_qsh_ac]
+kind = "ac_spin_hall_conductivity"
+photon_energies_ev = [0.0, 2.0, 3.0]
+fermi_energy_ev = 0.0
+temperature_k = 0.0
+broadening_ev = 0.08
+input_semantics = "defined_finite_model"

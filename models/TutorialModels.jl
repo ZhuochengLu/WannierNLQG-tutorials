@@ -5,6 +5,7 @@ include("rice_mele/RiceMeleModel.jl")
 include("dirac/DiracModel.jl")
 include("dirac/DCModel.jl")
 include("graphene/GrapheneModel.jl")
+include("bhz_shc/BHZSpinHallModel.jl")
 
 """Construct the chapter 17 point-orbital model; k is Cartesian in inverse Å."""
 function jerk_model(route)
@@ -49,6 +50,8 @@ function model(identity)
         return GrapheneModel.input()
     elseif family == "jerk"
         return jerk_model(parts[2])
+    elseif family == "bhz_shc"
+        return BHZSpinHallModel.real_space_input(parts[2])
     end
     error("unknown tutorial model identity: $identity")
 end

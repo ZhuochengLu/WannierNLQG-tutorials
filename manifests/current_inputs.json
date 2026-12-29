@@ -1112,5 +1112,145 @@
     "optional_data": true,
     "input": "examples/05_kslice_spin_responses/inputs/injection_integral.toml",
     "sha256": "22528b8bb7a15ee4f0855ded6895a5b512bcc09ce390729ca7aa4f537e6bf4cc"
+  },
+  {
+    "profile": "reference",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_qsh_dc",
+    "optional_data": false,
+    "input": "examples/18_spin_hall_conductivity/inputs/bhz_qsh_dc.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_trivial_dc",
+    "optional_data": false,
+    "input": "examples/18_spin_hall_conductivity/inputs/bhz_trivial_dc.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_rashba_dc",
+    "optional_data": false,
+    "input": "examples/18_spin_hall_conductivity/inputs/bhz_rashba_dc.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_qsh_ac",
+    "optional_data": false,
+    "input": "examples/18_spin_hall_conductivity/inputs/bhz_qsh_ac.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_qsh_shck",
+    "optional_data": false,
+    "input": "examples/18_spin_hall_conductivity/inputs/bhz_qsh_shck.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_qsh_acshck",
+    "optional_data": false,
+    "input": "examples/18_spin_hall_conductivity/inputs/bhz_qsh_acshck.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_magnetic_finite_full",
+    "optional_data": false,
+    "input": "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_finite_full.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_magnetic_6op_full",
+    "optional_data": false,
+    "input": "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_full.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_magnetic_6op_ibz",
+    "optional_data": false,
+    "input": "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_ibz.toml"
+  },
+  {
+    "profile": "smoke",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_magnetic_6op_ibz",
+    "optional_data": false,
+    "input": "test/fixtures/inputs/18_spin_hall_conductivity/bhz_magnetic_6op_ibz.toml"
+  },
+  {
+    "profile": "smoke",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_magnetic_finite_full",
+    "optional_data": false,
+    "input": "test/fixtures/inputs/18_spin_hall_conductivity/bhz_magnetic_finite_full.toml"
+  },
+  {
+    "profile": "smoke",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_qsh_ac",
+    "optional_data": false,
+    "input": "test/fixtures/inputs/18_spin_hall_conductivity/bhz_qsh_ac.toml"
+  },
+  {
+    "profile": "smoke",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_qsh_acshck",
+    "optional_data": false,
+    "input": "test/fixtures/inputs/18_spin_hall_conductivity/bhz_qsh_acshck.toml"
+  },
+  {
+    "profile": "smoke",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_qsh_dc",
+    "optional_data": false,
+    "input": "test/fixtures/inputs/18_spin_hall_conductivity/bhz_qsh_dc.toml"
+  },
+  {
+    "profile": "smoke",
+    "chapter": "18_spin_hall_conductivity",
+    "case": "bhz_qsh_shck",
+    "optional_data": false,
+    "input": "test/fixtures/inputs/18_spin_hall_conductivity/bhz_qsh_shck.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "19_pdwf_disentanglement",
+    "case": "si_pdwf_auto_bands",
+    "optional_data": false,
+    "input": "examples/19_pdwf_disentanglement/inputs/si_pdwf_auto_bands.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "19_pdwf_disentanglement",
+    "case": "si_pdwf_manual_bands",
+    "optional_data": false,
+    "input": "examples/19_pdwf_disentanglement/inputs/si_pdwf_manual_bands.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "19_pdwf_disentanglement",
+    "case": "si_standard_wide_bands",
+    "optional_data": false,
+    "input": "examples/19_pdwf_disentanglement/inputs/si_standard_wide_bands.toml"
+  },
+  {
+    "profile": "reference",
+    "chapter": "19_pdwf_disentanglement",
+    "case": "si_standard_manual_bands",
+    "optional_data": false,
+    "input": "examples/19_pdwf_disentanglement/inputs/si_standard_manual_bands.toml"
+  },
+  {
+    "profile": "smoke",
+    "chapter": "19_pdwf_disentanglement",
+    "case": "si_pdwf_auto_bands",
+    "optional_data": false,
+    "input": "test/fixtures/inputs/19_pdwf_disentanglement/si_pdwf_auto_bands.toml"
   }
 ]

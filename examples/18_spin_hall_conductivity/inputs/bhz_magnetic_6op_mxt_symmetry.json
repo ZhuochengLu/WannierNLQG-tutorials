@@ -1,0 +1,169 @@
+{
+    "model_definition": {
+        "bytes": 108769,
+        "schema": "wanniernlqg.native-model-definition/2",
+        "file": "bhz_magnetic_6op_mxt_symmetry.modeldef"
+    },
+    "qualification": {
+        "grid_covariance": "NOT_EVALUATED",
+        "production_eligible": false
+    },
+    "schema": "wanniernlqg.point-orbital-response-symmetry/2.0",
+    "basis": "fixed_orthogonal_point_orbitals",
+    "operations": [
+        {
+            "translation_fractional": [
+                0,
+                0,
+                0
+            ],
+            "antiunitary": false,
+            "representation_real": [
+                [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            ],
+            "rotation_fractional": [
+                [
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1
+                ]
+            ],
+            "representation_imag": [
+                [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ]
+        },
+        {
+            "translation_fractional": [
+                0,
+                0,
+                0
+            ],
+            "antiunitary": true,
+            "representation_real": [
+                [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    -1,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    -1
+                ]
+            ],
+            "rotation_fractional": [
+                [
+                    -1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1
+                ]
+            ],
+            "representation_imag": [
+                [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ]
+        }
+    ]
+}

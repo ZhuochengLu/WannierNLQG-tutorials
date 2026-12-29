@@ -1,0 +1,30 @@
+# Smoke fixture: Magnetic BHZ 6-operator complete_spin_velocity DC and AC SHC with M_x * T IBZ reduction.
+[model]
+source = "julia"
+identity = "bhz_shc/magnetic_6op"
+
+[response.execution]
+fourier_backend = "direct"
+response_symmetry_file = "../../../../examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_mxt_symmetry.json"
+response_symmetry_kmesh_mode = "reduced"
+response_symmetry_report_enabled = true
+
+[response.sampling]
+kind = "bz_mesh"
+k_mesh = [6, 6]
+spatial_dimension = 2
+
+[response.tasks.bhz_mag_6op_ibz_dc]
+kind = "spin_hall_conductivity"
+fermi_energies_ev = [-0.5, 0.0, 0.5]
+temperature_k = 300.0
+broadening_ev = 0.12
+input_semantics = "complete_spin_velocity"
+
+[response.tasks.bhz_mag_6op_ibz_ac]
+kind = "ac_spin_hall_conductivity"
+photon_energies_ev = [0.0, 1.5, 3.0]
+fermi_energy_ev = 0.0
+temperature_k = 300.0
+broadening_ev = 0.12
+input_semantics = "complete_spin_velocity"

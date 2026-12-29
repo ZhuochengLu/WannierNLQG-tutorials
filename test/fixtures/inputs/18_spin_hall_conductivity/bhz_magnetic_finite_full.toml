@@ -1,0 +1,27 @@
+# Smoke fixture: Magnetic BHZ finite-model DC and AC SHC on full BZ.
+[model]
+source = "julia"
+identity = "bhz_shc/magnetic"
+
+[response.execution]
+fourier_backend = "direct"
+
+[response.sampling]
+kind = "bz_mesh"
+k_mesh = [6, 6]
+spatial_dimension = 2
+
+[response.tasks.bhz_mag_fin_dc]
+kind = "spin_hall_conductivity"
+fermi_energies_ev = [-0.5, 0.0, 0.5]
+temperature_k = 300.0
+broadening_ev = 0.12
+input_semantics = "defined_finite_model"
+
+[response.tasks.bhz_mag_fin_ac]
+kind = "ac_spin_hall_conductivity"
+photon_energies_ev = [0.0, 1.5, 3.0]
+fermi_energy_ev = 0.0
+temperature_k = 300.0
+broadening_ev = 0.12
+input_semantics = "defined_finite_model"

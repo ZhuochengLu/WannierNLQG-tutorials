@@ -1,0 +1,36 @@
+schema = "wanniernlqg.spin-hall-conductivity/1.0"
+quantity = "spin_hall_conductivity"
+method = "conventional"
+scope = "k_slice"
+spatial_dimension = 2
+units = "(hbar/2e) S*m^2"
+unit_conversion = "1 (hbar/e)(Ohm*cm)^-1 = 200 (hbar/2e) S/m"
+pauli_vertex_convention = "J_sigma^{alpha,gamma} = (1/2){v_alpha, sigma^gamma}; hbar/2 and q_e=-e applied once in SHC SI prefactor"
+formula_identity = "kubo-interband-spin-hall-dual-ic/1.0"
+input_semantics = "defined_finite_model"
+broadening_ev = 0.0
+temperature_K = 0.0
+fermi_energies_ev = [0.0]
+gap_tolerance_ev = 1.0e-10
+denominator_regularization_ev = "NOT_APPLICABLE"
+cell_volume_angstrom3 = 160.0
+in_plane_area_angstrom2 = 16.0
+effective_thickness_angstrom = 10.0
+measure_definition = "unweighted k-point integrand in (hbar/2e) S*m^2"
+evaluated_kpoints = 6561
+producer_package_version = "1.3.0"
+model_identity = "wanniernlqg.owned-data/1:85465:1180852141427250:9"
+input_identity = "wanniernlqg.owned-data/1:85465:1180852141427250:9"
+input_source_kind = "native_point_orbital_derived"
+manifest_present = false
+operator_inventory = "hamiltonian,position,spin"
+operator_model_schema = "NOT_APPLICABLE_DEFINED_FINITE_MODEL"
+execution_eligible = true
+qualification_status = "COMPUTATION_READY"
+production_eligible = false
+quality_review_recommended = false
+qualification_reasons = String[]
+verified_contracts = ["input.orthogonal_finite_model", "input.required_operators", "input.structure"]
+unverified_contracts = ["material.production_qualification"]
+conflicting_contracts = String[]
+response_output_digits = 17

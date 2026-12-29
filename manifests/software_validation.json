@@ -358,5 +358,22 @@
       "removed": []
     },
     "independent_follow_up": "manifests/release_review416.json"
+  },
+  "v130_tutorials_upgrade": {
+    "adopted_version": "1.3.0",
+    "source_archive_sha256": "dad50c1f6dcaead0c8ac9daf217c2fca71b0435adb98855c0b849ea14925779a",
+    "release_tree_sha256": "bb38e00a67f93185211b9bdc2d8012a443d24415d61a0ae851779f694c88e2ec",
+    "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b",
+    "chapters_total": 19,
+    "ordinary_inputs_total": 174,
+    "reference_inputs": 102,
+    "smoke_inputs": 72,
+    "selected_figure_recipes": 69,
+    "existing_17_chapters_recomputation_required": false,
+    "ch12_template_update": "num_dump_cycles = 0 for v1.3.0 terminal-only checkpoint persistence; recorded v1.2.0 execution evidence preserved",
+    "ch18_and_ch19_executed_on_v130": true,
+    "v120_material_assets_preserved_unchanged": true,
+    "github_pushed": false,
+    "github_release_created": false
   }
 }

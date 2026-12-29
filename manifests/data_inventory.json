@@ -1944,6 +1944,201 @@
       "path": "examples/17_jerk_current/data/two_band_dense200/comparison.json",
       "bytes": 15907,
       "sha256": "e8f8dc4d5f57555a1d7c4b8993ff60b54091148ffc3ded5c9ff5ed825c86c994"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_bands.tsv",
+      "bytes": 46343,
+      "sha256": "3a374fb72caa511b1a470a137940f819925b32bd8eb887a2675ca739cc379fd9"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_full__bhz_mag_6op_full_ac__ac_spin_hall_conductivity.dat",
+      "bytes": 63156,
+      "sha256": "b3d1edd522d9eb2cacddb3403ce2e4a981f34a0692c175b33502795340329dcd"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_full__bhz_mag_6op_full_ac__ac_spin_hall_metadata.txt",
+      "bytes": 2240,
+      "sha256": "b03b9291a64f83c1f2b532ec7567b2ed018a907982e9ff2f3eb818e4ec658469"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_full__bhz_mag_6op_full_dc__spin_hall_conductivity.dat",
+      "bytes": 50593,
+      "sha256": "e1fe66828d66723d4bf81ec315d226c26abc8398e353ed7726a53a3524c9d1d4"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_full__bhz_mag_6op_full_dc__spin_hall_metadata.txt",
+      "bytes": 2144,
+      "sha256": "4eeea6e0a98044dc083da64ccc3b0335ca5582a54e49ad53f2fc5156d5e7e38f"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_ac__ac_spin_hall_conductivity.dat",
+      "bytes": 63156,
+      "sha256": "f2898f72ac41e74780c6c0e45f5bd95d5926f0753f020be84cb83b6581cf9164"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_ac__ac_spin_hall_metadata.txt",
+      "bytes": 2240,
+      "sha256": "845a1e91aab2a9df8c7336ca9699253cdfe5511b377672470a146016901ede2f"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_dc__spin_hall_conductivity.dat",
+      "bytes": 50593,
+      "sha256": "6414125ce815df08f90aae8ca5643ce8ba29ed8bfe3ee328c4d2048a7499e2d1"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_dc__spin_hall_metadata.txt",
+      "bytes": 2144,
+      "sha256": "0c0f5b15cc91de16af5f5792ac328fbe136171a295ae5522bd04d35736d1b59c"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_ibz__response_symmetry_summary.json",
+      "bytes": 20156,
+      "sha256": "b8388047fd878e46313026ff7aaad00eaf8891c917c21786bf94cfd4440c15c1"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_finite_full__bhz_mag_fin_ac__ac_spin_hall_conductivity.dat",
+      "bytes": 63033,
+      "sha256": "fddfbb708b37e311fc0d2012a3658907926c2e599ae78c6f813470541e8c1d97"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_finite_full__bhz_mag_fin_ac__ac_spin_hall_metadata.txt",
+      "bytes": 2167,
+      "sha256": "508851e5cc4b804c7bce24ed7c664a45028a56c76d566edf742ba4c5dfcea98e"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_finite_full__bhz_mag_fin_dc__spin_hall_conductivity.dat",
+      "bytes": 50528,
+      "sha256": "f5f4f2adb256af0c176aaac4a8a0bfc67a1135760536beb91bdc87cab6b911db"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_magnetic_finite_full__bhz_mag_fin_dc__spin_hall_metadata.txt",
+      "bytes": 2071,
+      "sha256": "ee3842f32e4406489f56062e121261220ec05f0df913637bd5b6176106e40cb4"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_qsh_ac__bhz_qsh_ac__ac_spin_hall_conductivity.dat",
+      "bytes": 74449,
+      "sha256": "5a6406debd67251802e80f865f92ff55139daff45bd9707099554bad405b3dc5"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_qsh_ac__bhz_qsh_ac__ac_spin_hall_metadata.txt",
+      "bytes": 2273,
+      "sha256": "2161b7f8d51e94e792b979a373d6d079a736e924dc0aca983316d4f687a36cd0"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_qsh_acshck__bhz_qsh_acshck__ac_spin_hall_conductivity_kslice.dat",
+      "bytes": 802404,
+      "sha256": "7f72979fcb8fd9b7115c9a1efa51867b3027af10ba24f49d328adbf941f1550d"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_qsh_acshck__bhz_qsh_acshck__ac_spin_hall_metadata.txt",
+      "bytes": 1582,
+      "sha256": "908d8c90a7455086e3f4bf2fd958fc6c68abf9c235c2095e6513762cd0366dea"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_qsh_dc__bhz_qsh_dc__spin_hall_conductivity.dat",
+      "bytes": 74201,
+      "sha256": "27243a5bab7f54e951e15496826f8c4d07cc767ac28be1dabff87306bde82e16"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_qsh_dc__bhz_qsh_dc__spin_hall_metadata.txt",
+      "bytes": 2306,
+      "sha256": "c6c5497ac0f2360f95dbc83dd97a398c632da6212ad6a5592c20324f279c09ab"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_qsh_shck__bhz_qsh_shck__spin_hall_conductivity_kslice.dat",
+      "bytes": 797572,
+      "sha256": "bd0434445524f55ff7f98f1e363af77dddf6e8133b78b8a5d4e8b9bfe8be64c2"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_qsh_shck__bhz_qsh_shck__spin_hall_metadata.txt",
+      "bytes": 1553,
+      "sha256": "1893e349fdcd6ee108e1a429e4b8bc5a1a96bef65b0a71661a75672d95b68216"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_rashba_dc__bhz_rashba_dc__spin_hall_conductivity.dat",
+      "bytes": 74737,
+      "sha256": "b9f1231b58870c403297f417690dee3142356a793ffae36689d1e516d35ed213"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_rashba_dc__bhz_rashba_dc__spin_hall_metadata.txt",
+      "bytes": 2306,
+      "sha256": "7a19ecf44e0dbb761c5852f4015d35a0444131e57118e9a6dceb5a2eb106777b"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_trivial_dc__bhz_trivial_dc__spin_hall_conductivity.dat",
+      "bytes": 74230,
+      "sha256": "ebd372ce5bccd7af95aac3d5e3500ac069c015ac0da612ce94bde00ab8fac7df"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/bhz_trivial_dc__bhz_trivial_dc__spin_hall_metadata.txt",
+      "bytes": 2306,
+      "sha256": "51fa8ed415141b87a7283294f5418dca5a9ffce37aebc1a59ef90d14cf2a37a7"
+    },
+    {
+      "path": "examples/18_spin_hall_conductivity/data/ch18_summary.json",
+      "bytes": 5461,
+      "sha256": "6d8d42657c05f59737e4f5e4dbaf9851de36994c97a5ea746f0e7b5c6ec2e154"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/dft_si_bands.tsv",
+      "bytes": 50427,
+      "sha256": "11e0e9e2805250c05a4b7c827e587a629f04f162c665c29d4a29fca04c324cb3"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/pdwf_comparison_summary.json",
+      "bytes": 8863,
+      "sha256": "256fcf9fd60a208c0b72eb595102a1121f78ffbf036bfa334c83b9da0e1fabaf"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_pdwf_auto_bands.dat",
+      "bytes": 64964,
+      "sha256": "6a9b553b8b04506be0a7740982a7e84205a124d8d168d15140dee27faa67449a"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_pdwf_auto_effective_config.toml",
+      "bytes": 3791,
+      "sha256": "a293f7062fddfccf28d28577f2e7ba35e76fd4effa31d91d8674713866b1a5c7"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_pdwf_auto_tb.dat",
+      "bytes": 1563774,
+      "sha256": "b10457b3fe60905d2d367cddd1a97c491ea21bdf9d2ec703c9c29af0ab92574f"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_pdwf_manual_bands.dat",
+      "bytes": 64965,
+      "sha256": "7a7fbc6a8a14a0e29f8267aac2c525492e77c324380fb5b3a1b418c94cd7de11"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_pdwf_manual_tb.dat",
+      "bytes": 1563774,
+      "sha256": "c24f24831828cde0a5745ec767f1054e5711e089e266b29c953cacd37883f695"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_projectabilities.tsv",
+      "bytes": 33036,
+      "sha256": "99898ad99b860495b2ec2525bc83967b8e39e703c930777727b4920998d22f2b"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_standard_manual_bands.dat",
+      "bytes": 64977,
+      "sha256": "0461fd1e9102a935596a80e269985a90836093eb34d694a3f2a114511e51c167"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_standard_manual_tb.dat",
+      "bytes": 1563774,
+      "sha256": "2680531a288fa650eafacfc58d9a7204f2d1da0df63d96f4baca6f5be87b714c"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_standard_wide_bands.dat",
+      "bytes": 64977,
+      "sha256": "f9359bc69edb8f2974a8651f2db078fa8ebfe9ffd7eadb520638dc7420596d86"
+    },
+    {
+      "path": "examples/19_pdwf_disentanglement/data/si_standard_wide_tb.dat",
+      "bytes": 1563774,
+      "sha256": "e9a449453174e9db4ce167f4f010bb3d1bae1a235e6af8ad71542412ddb52cd7"
     }
   ],
   "scope": "Selected plot data; no external model qualification"

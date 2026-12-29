@@ -61,4 +61,4 @@ profile = "hamiltonian_position"
 model_file = "results/fe-ordinary.h5"
 checkpoint_hdf5 = "results/fe-ordinary.wannierization.h5"
 num_print_cycles = 50
-num_dump_cycles = 50
+num_dump_cycles = 0

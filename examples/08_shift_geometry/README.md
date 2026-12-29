@@ -78,7 +78,7 @@ must be reported rather than silently enlarged.
 
 
 These geometric outputs are local pair averages, not mesh-weighted response
-cells. Neither the saved QHC/shift-vector maps nor their group-key migration
+cells. Neither the saved QHC/shift-vector maps nor their group-key format
 requires the response-table $`N_k`$ conversion discussed in chapters 04 and 05.
 Their units remain Å³ and Å, respectively. This distinction does not assert
 basis-independent equivalence for a selection that cuts a required complete block.

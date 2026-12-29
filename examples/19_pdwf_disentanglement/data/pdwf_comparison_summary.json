@@ -1,0 +1,207 @@
+{
+    "max_raw_amn_entry_abs2": 0.5841216327536525,
+    "negative_precondition_check": {
+        "tested_case": "dis_proj_auto=true with initialization=random",
+        "error_token": "PROJECTABILITY_INPUT_PRECONDITION",
+        "passed": true
+    },
+    "dft_vbm_ev": 6.23,
+    "dft_indirect_gap_ev": 0.495,
+    "effective_config_replay": {
+        "resolved_dis_proj_max": 0.734375,
+        "dis_proj_auto_removed_in_effective_config": true,
+        "bit_exact_zero_drift": true,
+        "centers_max_abs_diff": 0,
+        "resolved_dis_proj_min": 0.328125,
+        "spreads_max_abs_diff": 0,
+        "omega_i_max_abs_diff": 0
+    },
+    "routes": {
+        "si_pdwf_manual": {
+            "band_errors": {
+                "near_vbm_plus_2ev_count": 1125,
+                "valence_max_abs_mev": 306.445789515525,
+                "near_vbm_plus_2ev_max_abs_mev": 1566.8809806194836,
+                "near_vbm_plus_4ev_count": 1523,
+                "valence_rms_mev": 86.30420784854017,
+                "near_vbm_plus_2ev_rms_mev": 178.51806619471017,
+                "valence_count": 964,
+                "near_vbm_plus_4ev_rms_mev": 267.1670177670305,
+                "near_vbm_plus_4ev_max_abs_mev": 1680.8996088954639
+            },
+            "omega_total_angstrom2": 18.77000825022457,
+            "omega_tilde_angstrom2": 6.706720270544825,
+            "spreads_angstrom2": [
+                1.4857892527798913,
+                2.6330716526414086,
+                2.6330716523604165,
+                2.6330716543439916,
+                1.485788984532936,
+                2.6330716857367418,
+                2.6330716851806164,
+                2.6330716826485716
+            ],
+            "wall_seconds": 0.597,
+            "pdwf_diagnostics": {
+                "frozen_band_count_min": 6,
+                "otsu_between_class_variance": null,
+                "otsu_num_bins": 0,
+                "projectability_min": 4.879999999999999e-21,
+                "dis_proj_max": 0.75,
+                "projectability_max": 0.9958530773528018,
+                "excluded_sources": {
+                    "energy_only": 0,
+                    "projectability_only": 248,
+                    "energy_and_projectability": 0
+                },
+                "otsu_class_mode": "manual",
+                "band_block_label_expansion_disabled": true,
+                "num_wannier": 8,
+                "outer_band_count_min": 8,
+                "dis_proj_min": 0.05,
+                "otsu_occupied_bins": 0,
+                "num_kpoints": 64,
+                "frozen_band_count_max": 8,
+                "frozen_sources": {
+                    "energy_only": 0,
+                    "projectability_only": 422,
+                    "explicit_states_only": 0,
+                    "multi_source": 0
+                },
+                "outer_band_count_max": 14,
+                "projectability_mean": 0.4869487127058483,
+                "num_bands": 16,
+                "schema": "wanniernlqg.pdwf-window-diagnostics/1",
+                "threshold_mode": "manual"
+            },
+            "status": "COMPLETED",
+            "omega_i_angstrom2": 12.063287979679746,
+            "bands_sha256": "7a7fbc6a8a14a0e29f8267aac2c525492e77c324380fb5b3a1b418c94cd7de11",
+            "tb_sha256": "c24f24831828cde0a5745ec767f1054e5711e089e266b29c953cacd37883f695"
+        },
+        "si_pdwf_auto": {
+            "band_errors": {
+                "near_vbm_plus_2ev_count": 1125,
+                "valence_max_abs_mev": 321.7435731290017,
+                "near_vbm_plus_2ev_max_abs_mev": 546.1752462461451,
+                "near_vbm_plus_4ev_count": 1523,
+                "valence_rms_mev": 90.7291739727568,
+                "near_vbm_plus_2ev_rms_mev": 112.04328568071571,
+                "valence_count": 964,
+                "near_vbm_plus_4ev_rms_mev": 133.10876571225137,
+                "near_vbm_plus_4ev_max_abs_mev": 839.8266149355162
+            },
+            "omega_total_angstrom2": 23.73633570257503,
+            "omega_tilde_angstrom2": 10.423837360239576,
+            "spreads_angstrom2": [
+                1.6084650465989043,
+                3.419900852303586,
+                3.4199008523186394,
+                3.419900852309612,
+                1.608464816244185,
+                3.4199010942862103,
+                3.4199010942693984,
+                3.419901094244494
+            ],
+            "wall_seconds": 21.538,
+            "pdwf_diagnostics": {
+                "frozen_band_count_min": 6,
+                "otsu_between_class_variance": 0.16030380471721645,
+                "otsu_num_bins": 256,
+                "projectability_min": 4.879999999999999e-21,
+                "dis_proj_max": 0.734375,
+                "projectability_max": 0.9958530773528018,
+                "excluded_sources": {
+                    "energy_only": 0,
+                    "projectability_only": 494,
+                    "energy_and_projectability": 0
+                },
+                "otsu_class_mode": "three_class",
+                "band_block_label_expansion_disabled": true,
+                "num_wannier": 8,
+                "outer_band_count_min": 8,
+                "dis_proj_min": 0.328125,
+                "otsu_occupied_bins": 54,
+                "num_kpoints": 64,
+                "frozen_band_count_max": 8,
+                "frozen_sources": {
+                    "energy_only": 0,
+                    "projectability_only": 422,
+                    "explicit_states_only": 0,
+                    "multi_source": 0
+                },
+                "outer_band_count_max": 10,
+                "projectability_mean": 0.4869487127058483,
+                "num_bands": 16,
+                "schema": "wanniernlqg.pdwf-window-diagnostics/1",
+                "threshold_mode": "auto_multi_otsu"
+            },
+            "status": "COMPLETED",
+            "omega_i_angstrom2": 13.312498342335454,
+            "bands_sha256": "6a9b553b8b04506be0a7740982a7e84205a124d8d168d15140dee27faa67449a",
+            "tb_sha256": "b10457b3fe60905d2d367cddd1a97c491ea21bdf9d2ec703c9c29af0ab92574f"
+        },
+        "si_standard_wide": {
+            "band_errors": {
+                "near_vbm_plus_2ev_count": 1125,
+                "valence_max_abs_mev": 208.6037974029966,
+                "near_vbm_plus_2ev_max_abs_mev": 2952.1959305332607,
+                "near_vbm_plus_4ev_count": 1523,
+                "valence_rms_mev": 55.69238835319686,
+                "near_vbm_plus_2ev_rms_mev": 772.7953714859481,
+                "valence_count": 964,
+                "near_vbm_plus_4ev_rms_mev": 871.2815033154491,
+                "near_vbm_plus_4ev_max_abs_mev": 2952.1959305332607
+            },
+            "omega_total_angstrom2": 9.930042438697548,
+            "omega_tilde_angstrom2": 1.5207504593973393,
+            "spreads_angstrom2": [
+                1.2394738263406777,
+                1.2425175507153108,
+                1.2418054562238316,
+                1.2408133130158887,
+                1.240202011181606,
+                1.2427032309190795,
+                1.241950749606215,
+                1.240576300694939
+            ],
+            "wall_seconds": 0.953,
+            "status": "COMPLETED",
+            "omega_i_angstrom2": 8.409291979300209,
+            "bands_sha256": "f9359bc69edb8f2974a8651f2db078fa8ebfe9ffd7eadb520638dc7420596d86",
+            "tb_sha256": "e9a449453174e9db4ce167f4f010bb3d1bae1a235e6af8ad71542412ddb52cd7"
+        },
+        "si_standard_manual": {
+            "band_errors": {
+                "near_vbm_plus_2ev_count": 1125,
+                "valence_max_abs_mev": 313.2031133213664,
+                "near_vbm_plus_2ev_max_abs_mev": 372.1536008512594,
+                "near_vbm_plus_4ev_count": 1523,
+                "valence_rms_mev": 74.4539336578419,
+                "near_vbm_plus_2ev_rms_mev": 87.49858430172367,
+                "valence_count": 964,
+                "near_vbm_plus_4ev_rms_mev": 158.00724329442247,
+                "near_vbm_plus_4ev_max_abs_mev": 1563.9038005047362
+            },
+            "omega_total_angstrom2": 19.209175037643963,
+            "omega_tilde_angstrom2": 7.090908484334182,
+            "spreads_angstrom2": [
+                1.675224395414266,
+                2.6431209837398617,
+                2.643120983752222,
+                2.643120983776077,
+                1.6752242656983007,
+                2.643121141752858,
+                2.6431211417364597,
+                2.643121141773913
+            ],
+            "wall_seconds": 0.165,
+            "status": "COMPLETED",
+            "omega_i_angstrom2": 12.11826655330978,
+            "bands_sha256": "0461fd1e9102a935596a80e269985a90836093eb34d694a3f2a114511e51c167",
+            "tb_sha256": "2680531a288fa650eafacfc58d9a7204f2d1da0df63d96f4baca6f5be87b714c"
+        }
+    },
+    "package_version": "1.3.0",
+    "dft_cbm_ev": 6.725
+}

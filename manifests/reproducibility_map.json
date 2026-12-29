@@ -54,11 +54,11 @@
               ]
             ],
             "label": [
-              "Γ",
+              "\u0393",
               "X",
               "S",
               "Y",
-              "Γ"
+              "\u0393"
             ]
           }
         },
@@ -4624,11 +4624,11 @@
               ]
             ],
             "label": [
-              "Γ",
+              "\u0393",
               "H",
               "P",
               "N",
-              "Γ"
+              "\u0393"
             ]
           }
         },
@@ -6849,6 +6849,546 @@
         "removed_fields_rejected": true
       },
       "chapter": "17_jerk_current"
+    },
+    {
+      "case": "bhz_qsh_dc",
+      "input": "examples/18_spin_hall_conductivity/inputs/bhz_qsh_dc.toml",
+      "task_ids": [
+        "bhz_qsh_dc"
+      ],
+      "input_sha256": "7c1dac0ceafbc2bc263da2ac6c27a2ab535488f931847aba0bea0d50637a20c6",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on self-contained 2D BHZ spin Hall model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "julia",
+          "identity": "bhz_shc/qsh"
+        },
+        "sampling": {
+          "kind": "bz_mesh",
+          "k_mesh": [
+            81,
+            81
+          ],
+          "spatial_dimension": 2
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "18_spin_hall_conductivity"
+    },
+    {
+      "case": "bhz_trivial_dc",
+      "input": "examples/18_spin_hall_conductivity/inputs/bhz_trivial_dc.toml",
+      "task_ids": [
+        "bhz_trivial_dc"
+      ],
+      "input_sha256": "74e5e66dfd1785d557128d766f0859311cddfd41f35037d876de19e074fe5de3",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on self-contained 2D BHZ spin Hall model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "julia",
+          "identity": "bhz_shc/trivial"
+        },
+        "sampling": {
+          "kind": "bz_mesh",
+          "k_mesh": [
+            81,
+            81
+          ],
+          "spatial_dimension": 2
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "18_spin_hall_conductivity"
+    },
+    {
+      "case": "bhz_rashba_dc",
+      "input": "examples/18_spin_hall_conductivity/inputs/bhz_rashba_dc.toml",
+      "task_ids": [
+        "bhz_rashba_dc"
+      ],
+      "input_sha256": "5a730abe0e26ae129d6a3c68c6c988052c9aff771a8df4a0607cc01796f2091b",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on self-contained 2D BHZ spin Hall model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "julia",
+          "identity": "bhz_shc/rashba"
+        },
+        "sampling": {
+          "kind": "bz_mesh",
+          "k_mesh": [
+            81,
+            81
+          ],
+          "spatial_dimension": 2
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "18_spin_hall_conductivity"
+    },
+    {
+      "case": "bhz_qsh_ac",
+      "input": "examples/18_spin_hall_conductivity/inputs/bhz_qsh_ac.toml",
+      "task_ids": [
+        "bhz_qsh_ac"
+      ],
+      "input_sha256": "d040764216430f22312e4e33a7d406e1846d33701d3b9cb3c316f2c41093a060",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on self-contained 2D BHZ spin Hall model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "julia",
+          "identity": "bhz_shc/qsh"
+        },
+        "sampling": {
+          "kind": "bz_mesh",
+          "k_mesh": [
+            81,
+            81
+          ],
+          "spatial_dimension": 2
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "18_spin_hall_conductivity"
+    },
+    {
+      "case": "bhz_qsh_shck",
+      "input": "examples/18_spin_hall_conductivity/inputs/bhz_qsh_shck.toml",
+      "task_ids": [
+        "bhz_qsh_shck"
+      ],
+      "input_sha256": "8ea23efb879f4361b6d433c9c926a64d64f28f19328ff506a2a71a1c0c0e69e6",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on self-contained 2D BHZ spin Hall model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "julia",
+          "identity": "bhz_shc/qsh"
+        },
+        "sampling": {
+          "kind": "k_slice",
+          "k_mesh": [
+            81,
+            81
+          ],
+          "spatial_dimension": 2,
+          "origin": [
+            -0.5,
+            -0.5,
+            0.0
+          ],
+          "vector_1": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "vector_2": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "18_spin_hall_conductivity"
+    },
+    {
+      "case": "bhz_qsh_acshck",
+      "input": "examples/18_spin_hall_conductivity/inputs/bhz_qsh_acshck.toml",
+      "task_ids": [
+        "bhz_qsh_acshck"
+      ],
+      "input_sha256": "d092780728d039166e22e0087e22221961564f6c020b6fc22afc478c75f7316b",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on self-contained 2D BHZ spin Hall model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "julia",
+          "identity": "bhz_shc/qsh"
+        },
+        "sampling": {
+          "kind": "k_slice",
+          "k_mesh": [
+            81,
+            81
+          ],
+          "spatial_dimension": 2,
+          "origin": [
+            -0.5,
+            -0.5,
+            0.0
+          ],
+          "vector_1": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "vector_2": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "18_spin_hall_conductivity"
+    },
+    {
+      "case": "bhz_magnetic_finite_full",
+      "input": "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_finite_full.toml",
+      "task_ids": [
+        "bhz_mag_fin_dc",
+        "bhz_mag_fin_ac"
+      ],
+      "input_sha256": "1322ecc4a7c18fbf3222c27e69b191aafd419b44c9453a095f304dfde29d302a",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on self-contained 2D BHZ spin Hall model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "julia",
+          "identity": "bhz_shc/magnetic"
+        },
+        "sampling": {
+          "kind": "bz_mesh",
+          "k_mesh": [
+            48,
+            48
+          ],
+          "spatial_dimension": 2
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "18_spin_hall_conductivity"
+    },
+    {
+      "case": "bhz_magnetic_6op_full",
+      "input": "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_full.toml",
+      "task_ids": [
+        "bhz_mag_6op_full_dc",
+        "bhz_mag_6op_full_ac"
+      ],
+      "input_sha256": "393b265f267f3e560654b8c8e133880f4babf555ac9e1eab531c5058a8b90a46",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on self-contained 2D BHZ spin Hall model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "julia",
+          "identity": "bhz_shc/magnetic_6op"
+        },
+        "sampling": {
+          "kind": "bz_mesh",
+          "k_mesh": [
+            48,
+            48
+          ],
+          "spatial_dimension": 2
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "18_spin_hall_conductivity"
+    },
+    {
+      "case": "bhz_magnetic_6op_ibz",
+      "input": "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_ibz.toml",
+      "task_ids": [
+        "bhz_mag_6op_ibz_dc",
+        "bhz_mag_6op_ibz_ac"
+      ],
+      "input_sha256": "33a4c9848c524be9010090185a30ac021268aa959dff166469fd1db953e4bb93",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on self-contained 2D BHZ spin Hall model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "julia",
+          "identity": "bhz_shc/magnetic_6op"
+        },
+        "sampling": {
+          "kind": "bz_mesh",
+          "k_mesh": [
+            48,
+            48
+          ],
+          "spatial_dimension": 2
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "18_spin_hall_conductivity"
+    },
+    {
+      "case": "si_pdwf_auto_bands",
+      "input": "examples/19_pdwf_disentanglement/inputs/si_pdwf_auto_bands.toml",
+      "task_ids": [
+        "si_pdwf_auto_bands"
+      ],
+      "input_sha256": "2698cc0f0e188c1ddd6a795addb525ca4bd9bc704aa77072df2ded7483f43b77",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on QE 7.6 diamond Si (4x4x4) Wannier TB model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "wannier",
+          "model_file": "../data/si_pdwf_auto_tb.dat",
+          "real_space_replica_policy": "auto"
+        },
+        "sampling": {
+          "kind": "k_path",
+          "kpoints_per_segment": [
+            61,
+            61,
+            61,
+            61
+          ],
+          "spatial_dimension": 3,
+          "nodes": {
+            "fractional_coordinates": [
+              [
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                0.0,
+                0.5
+              ],
+              [
+                0.375,
+                0.375,
+                0.75
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "label": [
+              "L",
+              "\u0393",
+              "X",
+              "K",
+              "\u0393"
+            ]
+          }
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "19_pdwf_disentanglement"
+    },
+    {
+      "case": "si_pdwf_manual_bands",
+      "input": "examples/19_pdwf_disentanglement/inputs/si_pdwf_manual_bands.toml",
+      "task_ids": [
+        "si_pdwf_manual_bands"
+      ],
+      "input_sha256": "bd38f4c9fbb7262f814cb12f560bbb0ac8ec07192910a7d3ec4d3f4033b1b31f",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on QE 7.6 diamond Si (4x4x4) Wannier TB model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "wannier",
+          "model_file": "../data/si_pdwf_manual_tb.dat",
+          "real_space_replica_policy": "auto"
+        },
+        "sampling": {
+          "kind": "k_path",
+          "kpoints_per_segment": [
+            61,
+            61,
+            61,
+            61
+          ],
+          "spatial_dimension": 3,
+          "nodes": {
+            "fractional_coordinates": [
+              [
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                0.0,
+                0.5
+              ],
+              [
+                0.375,
+                0.375,
+                0.75
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "label": [
+              "L",
+              "\u0393",
+              "X",
+              "K",
+              "\u0393"
+            ]
+          }
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "19_pdwf_disentanglement"
+    },
+    {
+      "case": "si_standard_wide_bands",
+      "input": "examples/19_pdwf_disentanglement/inputs/si_standard_wide_bands.toml",
+      "task_ids": [
+        "si_standard_wide_bands"
+      ],
+      "input_sha256": "15d82d01bdade4e93f61410c00dfe35ac4318a3588369d02c14636e18d8180f5",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on QE 7.6 diamond Si (4x4x4) Wannier TB model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "wannier",
+          "model_file": "../data/si_standard_wide_tb.dat",
+          "real_space_replica_policy": "auto"
+        },
+        "sampling": {
+          "kind": "k_path",
+          "kpoints_per_segment": [
+            61,
+            61,
+            61,
+            61
+          ],
+          "spatial_dimension": 3,
+          "nodes": {
+            "fractional_coordinates": [
+              [
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                0.0,
+                0.5
+              ],
+              [
+                0.375,
+                0.375,
+                0.75
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "label": [
+              "L",
+              "\u0393",
+              "X",
+              "K",
+              "\u0393"
+            ]
+          }
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "19_pdwf_disentanglement"
+    },
+    {
+      "case": "si_standard_manual_bands",
+      "input": "examples/19_pdwf_disentanglement/inputs/si_standard_manual_bands.toml",
+      "task_ids": [
+        "si_standard_manual_bands"
+      ],
+      "input_sha256": "f74c7665112b4de688ea50c23af87a101d423edd999f48d150df1391b241a220",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on QE 7.6 diamond Si (4x4x4) Wannier TB model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "wannier",
+          "model_file": "../data/si_standard_manual_tb.dat",
+          "real_space_replica_policy": "auto"
+        },
+        "sampling": {
+          "kind": "k_path",
+          "kpoints_per_segment": [
+            61,
+            61,
+            61,
+            61
+          ],
+          "spatial_dimension": 3,
+          "nodes": {
+            "fractional_coordinates": [
+              [
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                0.0,
+                0.5
+              ],
+              [
+                0.375,
+                0.375,
+                0.75
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "label": [
+              "L",
+              "\u0393",
+              "X",
+              "K",
+              "\u0393"
+            ]
+          }
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      },
+      "chapter": "19_pdwf_disentanglement"
     }
   ],
   "figures": [
@@ -14227,6 +14767,262 @@
           "mesh200/jc_G_ordered_xxxx.dat": "e5ccda2f93cd78ce4843a01167b020761e17bf828fdad27b9e716602af9fdc24"
         }
       }
+    },
+    {
+      "id": "bhz_shc_dc_plateaus",
+      "chapter": "18_spin_hall_conductivity",
+      "engine": "retained_plot_bundle",
+      "script": "examples/18_spin_hall_conductivity/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "bhz_shc_dc_plateaus"
+      ],
+      "data": [
+        "examples/18_spin_hall_conductivity/data/bhz_bands.tsv",
+        "examples/18_spin_hall_conductivity/data/bhz_qsh_dc__bhz_qsh_dc__spin_hall_conductivity.dat",
+        "examples/18_spin_hall_conductivity/data/bhz_trivial_dc__bhz_trivial_dc__spin_hall_conductivity.dat",
+        "examples/18_spin_hall_conductivity/data/bhz_rashba_dc__bhz_rashba_dc__spin_hall_conductivity.dat"
+      ],
+      "figures": [
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_dc_plateaus.png",
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_dc_plateaus.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/18_spin_hall_conductivity/inputs/bhz_qsh_dc.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_trivial_dc.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_rashba_dc.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/18_spin_hall_conductivity/inputs/bhz_qsh_dc.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_trivial_dc.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_rashba_dc.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "models/bhz_shc/BHZSpinHallModel.jl"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
+    },
+    {
+      "id": "bhz_shc_ac_spectrum",
+      "chapter": "18_spin_hall_conductivity",
+      "engine": "retained_plot_bundle",
+      "script": "examples/18_spin_hall_conductivity/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "bhz_shc_ac_spectrum"
+      ],
+      "data": [
+        "examples/18_spin_hall_conductivity/data/bhz_qsh_ac__bhz_qsh_ac__ac_spin_hall_conductivity.dat"
+      ],
+      "figures": [
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_ac_spectrum.png",
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_ac_spectrum.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/18_spin_hall_conductivity/inputs/bhz_qsh_ac.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/18_spin_hall_conductivity/inputs/bhz_qsh_ac.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "models/bhz_shc/BHZSpinHallModel.jl"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
+    },
+    {
+      "id": "bhz_shc_kslice_maps",
+      "chapter": "18_spin_hall_conductivity",
+      "engine": "retained_plot_bundle",
+      "script": "examples/18_spin_hall_conductivity/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "bhz_shc_kslice_maps"
+      ],
+      "data": [
+        "examples/18_spin_hall_conductivity/data/bhz_qsh_shck__bhz_qsh_shck__spin_hall_conductivity_kslice.dat",
+        "examples/18_spin_hall_conductivity/data/bhz_qsh_acshck__bhz_qsh_acshck__ac_spin_hall_conductivity_kslice.dat"
+      ],
+      "figures": [
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_kslice_maps.png",
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_kslice_maps.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/18_spin_hall_conductivity/inputs/bhz_qsh_shck.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_qsh_acshck.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/18_spin_hall_conductivity/inputs/bhz_qsh_shck.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_qsh_acshck.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "models/bhz_shc/BHZSpinHallModel.jl"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
+    },
+    {
+      "id": "bhz_magnetic_6op_dual_channel",
+      "chapter": "18_spin_hall_conductivity",
+      "engine": "retained_plot_bundle",
+      "script": "examples/18_spin_hall_conductivity/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "bhz_magnetic_6op_dual_channel"
+      ],
+      "data": [
+        "examples/18_spin_hall_conductivity/data/bhz_magnetic_finite_full__bhz_mag_fin_dc__spin_hall_conductivity.dat",
+        "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_full__bhz_mag_6op_full_dc__spin_hall_conductivity.dat",
+        "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_dc__spin_hall_conductivity.dat",
+        "examples/18_spin_hall_conductivity/data/bhz_magnetic_finite_full__bhz_mag_fin_ac__ac_spin_hall_conductivity.dat",
+        "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_full__bhz_mag_6op_full_ac__ac_spin_hall_conductivity.dat",
+        "examples/18_spin_hall_conductivity/data/bhz_magnetic_6op_ibz__bhz_mag_6op_ibz_ac__ac_spin_hall_conductivity.dat"
+      ],
+      "figures": [
+        "examples/18_spin_hall_conductivity/figures/bhz_magnetic_6op_dual_channel.png",
+        "examples/18_spin_hall_conductivity/figures/bhz_magnetic_6op_dual_channel.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_finite_full.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_full.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_ibz.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_finite_full.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_full.toml",
+        "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_ibz.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "models/bhz_shc/BHZSpinHallModel.jl",
+        "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_mxt_symmetry.json",
+        "examples/18_spin_hall_conductivity/inputs/bhz_magnetic_6op_mxt_symmetry.modeldef"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
+    },
+    {
+      "id": "si_pdwf_projectability_otsu",
+      "chapter": "19_pdwf_disentanglement",
+      "engine": "retained_plot_bundle",
+      "script": "examples/19_pdwf_disentanglement/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "si_pdwf_projectability_otsu"
+      ],
+      "data": [
+        "examples/19_pdwf_disentanglement/data/si_projectabilities.tsv",
+        "examples/19_pdwf_disentanglement/data/pdwf_comparison_summary.json"
+      ],
+      "figures": [
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.png",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_auto.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_auto.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "examples/19_pdwf_disentanglement/wannierization/inputs/si.win",
+        "examples/19_pdwf_disentanglement/data/si_pdwf_auto_effective_config.toml"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
+    },
+    {
+      "id": "si_pdwf_band_comparison",
+      "chapter": "19_pdwf_disentanglement",
+      "engine": "retained_plot_bundle",
+      "script": "examples/19_pdwf_disentanglement/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "si_pdwf_band_comparison"
+      ],
+      "data": [
+        "examples/19_pdwf_disentanglement/data/dft_si_bands.tsv",
+        "examples/19_pdwf_disentanglement/data/si_pdwf_auto_bands.dat",
+        "examples/19_pdwf_disentanglement/data/si_standard_wide_bands.dat",
+        "examples/19_pdwf_disentanglement/data/si_standard_manual_bands.dat",
+        "examples/19_pdwf_disentanglement/data/pdwf_comparison_summary.json"
+      ],
+      "figures": [
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.png",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/19_pdwf_disentanglement/inputs/si_pdwf_auto_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_wide_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_manual_bands.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/19_pdwf_disentanglement/inputs/si_pdwf_auto_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_wide_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_manual_bands.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_auto.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_standard_wide.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_standard_manual.toml"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
+    },
+    {
+      "id": "si_pdwf_spread_and_errors",
+      "chapter": "19_pdwf_disentanglement",
+      "engine": "retained_plot_bundle",
+      "script": "examples/19_pdwf_disentanglement/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "si_pdwf_spread_and_errors"
+      ],
+      "data": [
+        "examples/19_pdwf_disentanglement/data/pdwf_comparison_summary.json"
+      ],
+      "figures": [
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.png",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/19_pdwf_disentanglement/inputs/si_pdwf_auto_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_pdwf_manual_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_wide_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_manual_bands.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_auto.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_manual.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_standard_wide.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_standard_manual.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "examples/19_pdwf_disentanglement/data/si_pdwf_auto_effective_config.toml"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
     }
   ]
 }

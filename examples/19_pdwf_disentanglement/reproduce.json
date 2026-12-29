@@ -1,0 +1,394 @@
+{
+  "schema": "tutorial-current-case-reproduction/4",
+  "cases": [
+    {
+      "case": "si_pdwf_auto_bands",
+      "input": "examples/19_pdwf_disentanglement/inputs/si_pdwf_auto_bands.toml",
+      "task_ids": [
+        "si_pdwf_auto_bands"
+      ],
+      "input_sha256": "2698cc0f0e188c1ddd6a795addb525ca4bd9bc704aa77072df2ded7483f43b77",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on QE 7.6 diamond Si (4x4x4) Wannier TB model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "wannier",
+          "model_file": "../data/si_pdwf_auto_tb.dat",
+          "real_space_replica_policy": "auto"
+        },
+        "sampling": {
+          "kind": "k_path",
+          "kpoints_per_segment": [
+            61,
+            61,
+            61,
+            61
+          ],
+          "spatial_dimension": 3,
+          "nodes": {
+            "fractional_coordinates": [
+              [
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                0.0,
+                0.5
+              ],
+              [
+                0.375,
+                0.375,
+                0.75
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "label": [
+              "L",
+              "\u0393",
+              "X",
+              "K",
+              "\u0393"
+            ]
+          }
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      }
+    },
+    {
+      "case": "si_pdwf_manual_bands",
+      "input": "examples/19_pdwf_disentanglement/inputs/si_pdwf_manual_bands.toml",
+      "task_ids": [
+        "si_pdwf_manual_bands"
+      ],
+      "input_sha256": "bd38f4c9fbb7262f814cb12f560bbb0ac8ec07192910a7d3ec4d3f4033b1b31f",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on QE 7.6 diamond Si (4x4x4) Wannier TB model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "wannier",
+          "model_file": "../data/si_pdwf_manual_tb.dat",
+          "real_space_replica_policy": "auto"
+        },
+        "sampling": {
+          "kind": "k_path",
+          "kpoints_per_segment": [
+            61,
+            61,
+            61,
+            61
+          ],
+          "spatial_dimension": 3,
+          "nodes": {
+            "fractional_coordinates": [
+              [
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                0.0,
+                0.5
+              ],
+              [
+                0.375,
+                0.375,
+                0.75
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "label": [
+              "L",
+              "\u0393",
+              "X",
+              "K",
+              "\u0393"
+            ]
+          }
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      }
+    },
+    {
+      "case": "si_standard_wide_bands",
+      "input": "examples/19_pdwf_disentanglement/inputs/si_standard_wide_bands.toml",
+      "task_ids": [
+        "si_standard_wide_bands"
+      ],
+      "input_sha256": "15d82d01bdade4e93f61410c00dfe35ac4318a3588369d02c14636e18d8180f5",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on QE 7.6 diamond Si (4x4x4) Wannier TB model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "wannier",
+          "model_file": "../data/si_standard_wide_tb.dat",
+          "real_space_replica_policy": "auto"
+        },
+        "sampling": {
+          "kind": "k_path",
+          "kpoints_per_segment": [
+            61,
+            61,
+            61,
+            61
+          ],
+          "spatial_dimension": 3,
+          "nodes": {
+            "fractional_coordinates": [
+              [
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                0.0,
+                0.5
+              ],
+              [
+                0.375,
+                0.375,
+                0.75
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "label": [
+              "L",
+              "\u0393",
+              "X",
+              "K",
+              "\u0393"
+            ]
+          }
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      }
+    },
+    {
+      "case": "si_standard_manual_bands",
+      "input": "examples/19_pdwf_disentanglement/inputs/si_standard_manual_bands.toml",
+      "task_ids": [
+        "si_standard_manual_bands"
+      ],
+      "input_sha256": "f74c7665112b4de688ea50c23af87a101d423edd999f48d150df1391b241a220",
+      "calculation_record": "Actual WannierNLQG 1.3.0 execution on QE 7.6 diamond Si (4x4x4) Wannier TB model.",
+      "matching_new_default_values": true,
+      "provenance": {
+        "model": {
+          "source": "wannier",
+          "model_file": "../data/si_standard_manual_tb.dat",
+          "real_space_replica_policy": "auto"
+        },
+        "sampling": {
+          "kind": "k_path",
+          "kpoints_per_segment": [
+            61,
+            61,
+            61,
+            61
+          ],
+          "spatial_dimension": 3,
+          "nodes": {
+            "fractional_coordinates": [
+              [
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                0.0,
+                0.5
+              ],
+              [
+                0.375,
+                0.375,
+                0.75
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "label": [
+              "L",
+              "\u0393",
+              "X",
+              "K",
+              "\u0393"
+            ]
+          }
+        },
+        "software_version": "1.3.0",
+        "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "id": "si_pdwf_projectability_otsu",
+      "chapter": "19_pdwf_disentanglement",
+      "engine": "retained_plot_bundle",
+      "script": "examples/19_pdwf_disentanglement/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "si_pdwf_projectability_otsu"
+      ],
+      "data": [
+        "examples/19_pdwf_disentanglement/data/si_projectabilities.tsv",
+        "examples/19_pdwf_disentanglement/data/pdwf_comparison_summary.json"
+      ],
+      "figures": [
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.png",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_auto.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_auto.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "examples/19_pdwf_disentanglement/wannierization/inputs/si.win",
+        "examples/19_pdwf_disentanglement/data/si_pdwf_auto_effective_config.toml"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
+    },
+    {
+      "id": "si_pdwf_band_comparison",
+      "chapter": "19_pdwf_disentanglement",
+      "engine": "retained_plot_bundle",
+      "script": "examples/19_pdwf_disentanglement/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "si_pdwf_band_comparison"
+      ],
+      "data": [
+        "examples/19_pdwf_disentanglement/data/dft_si_bands.tsv",
+        "examples/19_pdwf_disentanglement/data/si_pdwf_auto_bands.dat",
+        "examples/19_pdwf_disentanglement/data/si_standard_wide_bands.dat",
+        "examples/19_pdwf_disentanglement/data/si_standard_manual_bands.dat",
+        "examples/19_pdwf_disentanglement/data/pdwf_comparison_summary.json"
+      ],
+      "figures": [
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.png",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/19_pdwf_disentanglement/inputs/si_pdwf_auto_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_wide_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_manual_bands.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/19_pdwf_disentanglement/inputs/si_pdwf_auto_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_wide_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_manual_bands.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_auto.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_standard_wide.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_standard_manual.toml"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
+    },
+    {
+      "id": "si_pdwf_spread_and_errors",
+      "chapter": "19_pdwf_disentanglement",
+      "engine": "retained_plot_bundle",
+      "script": "examples/19_pdwf_disentanglement/plot_reference.py",
+      "script_args": [
+        "--figure",
+        "si_pdwf_spread_and_errors"
+      ],
+      "data": [
+        "examples/19_pdwf_disentanglement/data/pdwf_comparison_summary.json"
+      ],
+      "figures": [
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.png",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.pdf"
+      ],
+      "related_current_inputs": [
+        "examples/19_pdwf_disentanglement/inputs/si_pdwf_auto_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_pdwf_manual_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_wide_bands.toml",
+        "examples/19_pdwf_disentanglement/inputs/si_standard_manual_bands.toml"
+      ],
+      "recorded_execution_inputs": [
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_auto.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_pdwf_manual.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_standard_wide.toml",
+        "examples/19_pdwf_disentanglement/wannierization/si_standard_manual.toml"
+      ],
+      "archived_setting_templates": [],
+      "model_provenance_files": [
+        "examples/19_pdwf_disentanglement/data/si_pdwf_auto_effective_config.toml"
+      ],
+      "retained_legacy_case_builders": [],
+      "case_association_method": "EXACT_V130_EXECUTION",
+      "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
+      "data_formats": {}
+    }
+  ],
+  "inline_provenance_count": 0,
+  "pdwf_wannierization": {
+    "software_version": "1.3.0",
+    "source_archive_sha256": "dad50c1f6dcaead0c8ac9daf217c2fca71b0435adb98855c0b849ea14925779a",
+    "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b",
+    "templates": {
+      "si_pdwf_auto": "f6db6a7323eff02f009426064dabc85750cec09a9a67fc7297030da378f48029",
+      "si_pdwf_manual": "966e48c42989e8243f4dcab928122ca9030c0657ff72d5d6464edff8a240b0c5",
+      "si_standard_wide": "50199a591f24f0e785da84b9935d7d27113d40d11bc5cc60b20f405262d1e1ac",
+      "si_standard_manual": "7142de9799d8444cffef0e9bcdeb76ecf3c966e4586f929b4e355b73b2db9d17"
+    },
+    "effective_config_file": "examples/19_pdwf_disentanglement/data/si_pdwf_auto_effective_config.toml",
+    "effective_config_sha256": "a293f7062fddfccf28d28577f2e7ba35e76fd4effa31d91d8674713866b1a5c7",
+    "summary_file": "examples/19_pdwf_disentanglement/data/pdwf_comparison_summary.json",
+    "summary_sha256": "256fcf9fd60a208c0b72eb595102a1121f78ffbf036bfa334c83b9da0e1fabaf"
+  }
+}

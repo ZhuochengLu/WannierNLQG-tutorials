@@ -1,0 +1,31 @@
+# Magnetic BHZ model (M_x * T symmetric): defined_finite_model DC and AC SHC on full BZ.
+[model]
+source = "julia"
+identity = "bhz_shc/magnetic"
+
+[response.execution]
+fourier_backend = "direct"
+
+[response.sampling]
+kind = "bz_mesh"
+k_mesh = [48, 48]
+spatial_dimension = 2
+
+[response.tasks.bhz_mag_fin_dc]
+kind = "spin_hall_conductivity"
+fermi_energy_min_ev = -2.0
+fermi_energy_max_ev = 2.0
+fermi_energy_num_points = 81
+temperature_k = 300.0
+broadening_ev = 0.12
+input_semantics = "defined_finite_model"
+
+[response.tasks.bhz_mag_fin_ac]
+kind = "ac_spin_hall_conductivity"
+photon_energy_min_ev = 0.0
+photon_energy_max_ev = 5.0
+photon_energy_num_points = 101
+fermi_energy_ev = 0.0
+temperature_k = 300.0
+broadening_ev = 0.12
+input_semantics = "defined_finite_model"
