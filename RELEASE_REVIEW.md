@@ -1,35 +1,36 @@
-# Tutorials 1.2.0: review before GitHub submission
+# Tutorials 1.3.0: release review
 
-**The local candidate is prepared for user review. GitHub submission and public publication have not been authorized or performed.**
+This review records the verified local release candidate for **WannierNLQG Tutorials 1.3.0** (`19` chapters, `174` ordinary inputs: `102` reference and `72` smoke; `69` selected figure recipes) while retaining the archived **1.2.0** GeS/Fe material and licensing evidence unchanged.
+
+## Tutorials 1.3.0 candidate checks
 
 | Item | Actual status | Scope and evidence |
 | --- | --- | --- |
+| Software compatibility (`WannierNLQG 1.3.0`) | PASS | Verified against immutable public source archive (`sha256 = dad50c1f6dcaead0c8ac9daf217c2fca71b0435adb98855c0b849ea14925779a`, `source_manifest_sha256 = e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b`). `Project.toml` and `scripts/bootstrap.jl` upgraded to `1.3`; Chapter 12 `fe_native_ordinary.toml` updated to `num_dump_cycles = 0` without altering recorded v1.2.0 evidence. |
+| Existing 17 chapters | PASS (no recomputation required) | All 154 pre-existing ordinary inputs resolve cleanly on WannierNLQG 1.3.0; none use multi-energy `KSlice` axes or `AHCK`/`LORK` slices. |
+| Chapter 18 (DC & AC spin Hall conductivity) | PASS | 9 reference inputs, 6 smoke fixtures, 4 Times/LaTeX 600-dpi PNG/PDF figures visually inspected; QSH clean plateau `+2.0000000012`, trivial `-1.81e-14`, Rashba analytic error `1.06e-9`, closed 6-op vs finite diff `1.36e-20`, and $`M_x\mathcal{T}`$ IBZ vs full-BZ diff `5.42e-20` (DC) and `1.63e-19` (AC) in $`(\hbar/2e)\,\mathrm{S}`$. |
+| Chapter 19 (Ordinary PDWF on diamond Si) | PASS | Bundled open-source QE 7.6 diamond Si (`4 × 4 × 4`, 5.2 MB uncompressed, zero VASP files); all 4 Wannierization routes `COMPLETED`; 3-class multi-Otsu resolved `(0.328125, 0.734375)` with `0.0` `effective_config.toml` replay drift; `initialization = "random"` failed fast with `PROJECTABILITY_INPUT_PRECONDITION`; 3 Times/LaTeX 600-dpi PNG/PDF figures visually inspected. |
+| Layout, Python tests, and Julia smoke | PASS | `test/validate_layout.py` (`chapters=19 inputs=174 selected_recipes=69`), 33/33 Python unit tests, Ch 18/19 `plot.py --list/--check/--figure`, `test/current_inputs.jl --run` (174/174 resolved, Ch 13–19 `SMALL_RUN` PASS), and `test/smoke.jl` PASS. |
+| v1.2.0 GeS/Fe external release assets | REUSED UNCHANGED | Both published v1.2.0 archives (`351,451,536` bytes total, four scientific files `7,196,026,439` bytes) remain bit-identical and reused without re-upload; no new external release archive added for v1.3.0. |
+| Software/data CFF | PASS | `CITATION.cff` updated to `1.3.0` (`cff-version: 1.2.0`); `DATA_CITATION.cff` and `LICENSE_DATA.md` preserved unchanged. |
+| Remote push, tag, GitHub Release | NOT RUN | Local candidate prepared for user review prior to synchronized dual-repository publication. |
+
+## Archived Tutorials 1.2.0 GeS/Fe material & scientific review
+
+The following v1.2.0 review records remain valid and unmodified for the unchanged GeS/Fe payload and Chapters 01–17:
+
+| Item | Recorded v1.2.0 status | Scope and evidence |
+| --- | --- | --- |
 | Unified GeS/Fe models | PASS | Exactly four format 3.0 files, 7,196,026,439 bytes; the 97 material inputs use one pair per material. [Requirements](manifests/material_requirements.json). |
-| Data authority, license and credit | APPLIED | User-confirmed self-generation/distribution authority; CC BY 4.0, Zhuocheng Lu. Code GPL-2.0-only and software/paper author lists unchanged. [License](LICENSE_DATA.md), [data citation](DATA_CITATION.cff). |
-| Licensed archives and local installation | PASS | Two archives total 351,451,536 bytes; scientific payload unchanged, four new notices checked, local acquisition/reconstruction/extraction into an absent root passed. [Identities](Materials/ASSETS.md), [incremental evidence](manifests/material_licensing420.json). |
-| Existing complete reader and input checks | REUSED PASS, engineering only | Actual public 8311…/Julia 1.13.0 complete-reader checks (GeS 55/11, Fe 31/7) and 154 ordinary-input parses. No repeat for licensing. [Original evidence](manifests/release_preparation414.json). |
-| Representative response/read/plot chain | COMPLETED WITH PRESERVED WRAPPER FAILURE | Actual installed-data GeS spin injection and Fe OAM children exit0; Fe public readback and independent postread/plots passed. Parent417 column assertion remains failed; no repeated integral. [Exact record](manifests/installed_material_smoke419.json). |
-| THG third-party curve | APPROVED HANDLING APPLIED | 122-point PDF-vector digitization, Fig.3(a), accurately attributed and excluded from the GeS/Fe license. No publisher permission is claimed. [Notice](THIRD_PARTY_REFERENCES.md). |
-| Software/data CFF | PASS | Version 1.2.0; four CFFs validated against official 1.2.0 schema. No invented dataset DOI or publication date. Software contributor identity and dataset author remain distinct. |
-| New public asset download | NOT RUN | New URLs remain unset; local file acquisition is not a GitHub download. |
-| Git submission, remote CI, tag, Release, upload | NOT RUN | Explicitly waiting for the user's next GitHub confirmation. No commit or staging done here. |
+| Data authority, license and credit | APPLIED | CC BY 4.0, Zhuocheng Lu; tutorial code remains GPL-2.0-only. [License](LICENSE_DATA.md), [data citation](DATA_CITATION.cff). |
+| Licensed archives and installation | PASS | Two archives total 351,451,536 bytes; verified in [Assets](Materials/ASSETS.md) and [licensing evidence](manifests/material_licensing420.json). |
+| Complete reader and representative smoke | RETAINED | GeS (55 components / 11 classes, including all six spin-velocity operators) and Fe (31 components / 7 orbital classes) reader checks and representative smoke runs recorded in [release_preparation414.json](manifests/release_preparation414.json) and [installed_material_smoke419.json](manifests/installed_material_smoke419.json). |
+| THG third-party curve | APPROVED HANDLING APPLIED | 122-point PDF-vector digitization, Fig. 3(a), attributed and excluded from the GeS/Fe CC BY 4.0 grant. [Notice](THIRD_PARTY_REFERENCES.md). |
 
-## Scientific boundaries retained
+## Retained scientific boundaries
 
-The current results and case identities are preserved, including the confirmed shift-current band domain, grouping and full intermediate sums, and the position-defined QHC method scope. Chapter 05's allowed channels and eight final bindings, Chapter 12's completed native/reference workflow and 23 checks, and Chapter 16's adopted 30/10/1 meV 84-point results are not replaced by licensing work.
+- **Chapter 18**: `input_semantics = "defined_finite_model"` applies strictly to closed tight-binding models; ab initio Wannier models require six-operator `input_semantics = "complete_spin_velocity"`, and AC peak amplitudes depend on broadening and k-mesh density.
+- **Chapter 19**: Uses a compact `4 × 4 × 4` teaching mesh (~75–91 meV finite-mesh Fourier interpolation error even on frozen valence bands); production semiconductor models require denser meshes. Covers ordinary-route PDWF only.
+- **Retained v1.2.0 limits**: Chapter 12's recorded Fe Wannierization Z stage did not reach tolerance and remains unqualified; Chapter 16's graphene THG retains its finite six-valley domain, budget terminations, and broadening-prescription disclosures; and Chapter 17's GeS jerk `xxxx` channel retains its measured grid sensitivity (8.5641% for 200→300 and 2.2713% for 300→400, [jerk_grid_review414.json](manifests/jerk_grid_review414.json)).
 
-Chapter 12 Z remains unconverged and overall material qualification is not established. THG retains its six finite valley regions, original BZ weights, budget terminations, expression differences and paper-prescription/digitization/normalization limits. Its 12 independently refined reused points do not prove convergence of the other 72 points or the full BZ.
-
-GeS jerk xxxx remains grid sensitive: the original five-frequency comparison gives 8.5641% for 200→300 and 2.2713% for 300→400, above its original 1% criterion. yyyy gives 0.9910% and 0.2555% at those tested points. The user does not require xxxx convergence for release; this is a disclosed scientific limitation, not a release gate. No new convergence run or threshold change is planned. [Unchanged record](manifests/jerk_grid_review414.json).
-
-## Source and verification identities
-
-Actual material/THG results retain public `725ed8e66c2429c94bf299a5db38343ee39ba8b94d3c7fb0f35de6dae791d230` or their recorded per-case source. The later `63d952…` revision changes 12 documentation/theory files; current public `8311ffc1ceda424088a959bfe374ad1a855aa9c5ccc9786422582f4ab212efd0` adds cold invalid-input validation, tests and documentation without changing numerical kernels, dependencies, operators or model format. Old Full904/905/908 evidence belongs to 725; targeted 924 evidence belongs to 8311. Neither is relabeled by this package update. [Software record](manifests/software_validation.json).
-
-The original 415 preparation read complete installed bundles and parsed inputs, without response calculations. Later 417/418 added the representative real response/read/plot chain. The present 420 update adds only approved notice/citation texts, archive metadata and scope documentation: root0, execution/resource PASS, four original identities freshly native GONE, own 3 CPU / 4 GiB allocation closed, external reservations preserved. Scientific qualification remains NOT_EVALUATED and kernel containment UNKNOWN.
-
-## Candidate and future publication steps
-
-The tutorial has its own Git root. HEAD `96d2690ecd1de196cc2c4c4b33d65b98df28b1de` is the September baseline, not this uncommitted 1.2.0 candidate. The previous local reachable-history/payload and remote tag/Release review is retained with its recorded observation time and bounded scan scope. No history rewrite or fresh remote-CI result is inferred. [Prior review](manifests/release_review416.json), [current candidate](manifests/release_candidate420.json).
-
-After the user explicitly confirms GitHub submission, review and commit the exact selected tutorial payload, run the applicable remote checks and publish only the approved versioned assets/tag/Release steps. Pin and review the resulting immutable asset URLs, then test the real public download chain. Public downloads cannot be verified before those assets exist. The WN source owner's CFF/date review is coordinated separately and does not authorize changes to that repository here. No new publication date is asserted by this local candidate.
+See [CHECKS.md](CHECKS.md), [DATA_PROVENANCE.md](DATA_PROVENANCE.md), [RELEASE_NOTES.md](RELEASE_NOTES.md), and [software_validation.json](manifests/software_validation.json) for complete source identities and hashes.

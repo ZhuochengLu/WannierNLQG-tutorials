@@ -306,7 +306,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_dc_plateaus.png": "d1551d7e66adf9cbab7af1cf6e77a7324089e119e63aa2688d79bd2cb9b00050",
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_dc_plateaus.pdf": "79991f708ca9576898b9b9411384b1a0d9739d00437d865f005d214d272b39ae"
+      }
     },
     {
       "id": "bhz_shc_ac_spectrum",
@@ -337,7 +341,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_ac_spectrum.png": "336d0d13191ab4b0a05705c9a9abe8cdf340143ed516e24f05569c6d818f45fa",
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_ac_spectrum.pdf": "85d0ec2c28a33244a9c5e206c3f59d4cf44cb766bc243402e115b05b8b545d07"
+      }
     },
     {
       "id": "bhz_shc_kslice_maps",
@@ -371,7 +379,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_kslice_maps.png": "43b02e3c722ec5cf47f40e6b24f0d6c57e2d73aec940d33d585fed70a726171d",
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_kslice_maps.pdf": "b0405c0cda728ae0bc866c14fe3849c00a7481348226396e214990ce25c0b38b"
+      }
     },
     {
       "id": "bhz_magnetic_6op_dual_channel",
@@ -413,7 +425,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/18_spin_hall_conductivity/figures/bhz_magnetic_6op_dual_channel.png": "458dbe4b6108cd2eab768b69d4abddf6cb771d0bc49efa7e5c1759cb5a3770f9",
+        "examples/18_spin_hall_conductivity/figures/bhz_magnetic_6op_dual_channel.pdf": "d24224a617aec6c8721b6d2d1d2586bceb2ee04320c344eea455fde51249fd6f"
+      }
     }
   ],
   "inline_provenance_count": 0,

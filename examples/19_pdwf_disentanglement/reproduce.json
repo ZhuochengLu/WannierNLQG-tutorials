@@ -55,10 +55,10 @@
             ],
             "label": [
               "L",
-              "\u0393",
+              "Γ",
               "X",
               "K",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -120,10 +120,10 @@
             ],
             "label": [
               "L",
-              "\u0393",
+              "Γ",
               "X",
               "K",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -185,10 +185,10 @@
             ],
             "label": [
               "L",
-              "\u0393",
+              "Γ",
               "X",
               "K",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -250,10 +250,10 @@
             ],
             "label": [
               "L",
-              "\u0393",
+              "Γ",
               "X",
               "K",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -294,7 +294,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.png": "81ee0e4a56c77913cfdbeadd31e2c1e16d3f6517a151eeec7f47b67ff17a6510",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.pdf": "30f73f2f628c1c4380813b080b7e4cccd13da8ef6faf6fd89bc1328c21328f8b"
+      }
     },
     {
       "id": "si_pdwf_band_comparison",
@@ -335,7 +339,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.png": "26b54edac185d98ee4c3806c090d9ecb973ab1e7cd5ed06119f69f8b51f1203b",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.pdf": "75248050d00873fe18b2c6821d3b1e846d6d9b6531400fe69f84ef698a01b1bc"
+      }
     },
     {
       "id": "si_pdwf_spread_and_errors",
@@ -372,7 +380,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.png": "730637aed9bd48706f7478ec4c07097308704be83ac14e3d5a58e0c340fe791b",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.pdf": "83ac97d8630814975bf8b6b31dc792c8f35abdfaaffc620c930c7485c4c20cc7"
+      }
     }
   ],
   "inline_provenance_count": 0,

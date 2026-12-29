@@ -42,15 +42,27 @@ def load_shc_table(path: Path) -> tuple[list[str], "np.ndarray"]:
 
 
 def col_pair(cols: list[str], arr, comp: str) -> tuple["np.ndarray", "np.ndarray"]:
-    """Return (Re, Im) columns for tensor component e.g. 'xy_z'."""
+    """Return (Re, Im) columns for tensor component e.g. 'xyz'."""
     re_names = (f"{comp}_real", f"Re({comp})", f"Re_{comp}", f"{comp}_Re", f"re_{comp}")
     im_names = (f"{comp}_imag", f"Im({comp})", f"Im_{comp}", f"{comp}_Im", f"im_{comp}")
     re_idx = next((i for i, c in enumerate(cols) if c in re_names), None)
     im_idx = next((i for i, c in enumerate(cols) if c in im_names), None)
     if re_idx is None or im_idx is None:
-        # Fallback: standard 2D SHC order (xx_z, xy_z, yx_z, yy_z or 3x3x3)
+        # Fallback: standard 2D SHC order (xxz, xyz, yxz, yyz or 3x3x3)
         raise ValueError(f"Component {comp} not found in columns: {cols}")
     return arr[:, re_idx], arr[:, im_idx]
+
+
+def apply_legend(ax, *, loc: str = "best", framed: bool = False, fontsize: float = 9.5, ncol: int = 1):
+    """Apply nlqg_figure.py legend styling (frameless in whitespace; thin gray frame over curves/shading)."""
+    if not framed:
+        return ax.legend(loc=loc, fontsize=fontsize, ncol=ncol, frameon=False)
+    leg = ax.legend(loc=loc, fontsize=fontsize, ncol=ncol, frameon=True, fancybox=True, framealpha=0.92)
+    frame = leg.get_frame()
+    frame.set_facecolor("white")
+    frame.set_edgecolor("0.25")
+    frame.set_linewidth(0.8)
+    return leg
 
 
 def main() -> None:
@@ -102,7 +114,6 @@ def main() -> None:
     if args.figure in (None, "bhz_shc_dc_plateaus"):
         bands = np.loadtxt(track("bhz_bands.tsv"), comments="#")
         kdist = bands[:, 0]
-        # Segment ticks at indices 0, 60, 120, 180
         ticks = [kdist[0], kdist[60], kdist[120], kdist[180]]
         tlabels = [r"$\Gamma$", r"$X$", r"$M$", r"$\Gamma$"]
 
@@ -117,12 +128,12 @@ def main() -> None:
         ras_exact = 2.0 / (1.0 + 0.4 ** 2)
 
         fig, (ax1, ax2) = plt.subplots(
-            1, 2, figsize=(10.2, 4.3), gridspec_kw={"width_ratios": [1.0, 1.25]}, layout="constrained"
+            1, 2, figsize=(10.4, 4.35), gridspec_kw={"width_ratios": [1.0, 1.25]}, layout="constrained"
         )
         # Left panel: bands
         for b in range(4):
-            ax1.plot(kdist, bands[:, 3 + b], color="#104E8B", lw=1.6, label="QSH ($M=1.0$)" if b == 0 else None)
-            ax1.plot(kdist, bands[:, 7 + b], color="#7A7A7A", lw=1.1, ls=":", label="Trivial ($M=2.5$)" if b == 0 else None)
+            ax1.plot(kdist, bands[:, 3 + b], color="#104E8B", lw=1.6, label=r"QSH ($M=1.0$)" if b == 0 else None)
+            ax1.plot(kdist, bands[:, 7 + b], color="#7A7A7A", lw=1.1, ls=":", label=r"Trivial ($M=2.5$)" if b == 0 else None)
             ax1.plot(kdist, bands[:, 11 + b], color="#FF7F24", lw=1.25, ls="--", label=r"Rashba ($\lambda_R=0.4$)" if b == 0 else None)
         for tk in ticks[1:-1]:
             ax1.axvline(tk, color="0.75", lw=0.8)
@@ -135,7 +146,7 @@ def main() -> None:
         ax1.set_ylabel("Energy (eV)")
         ax1.set_title("(a) 2D BHZ band dispersions")
         ax1.tick_params(which="both", direction="in", top=True, right=True)
-        ax1.legend(loc="upper right", fontsize=9.5, frameon=True, facecolor="white", framealpha=0.88, edgecolor="none")
+        apply_legend(ax1, loc="upper right", framed=True, fontsize=9.5)
 
         # Right panel: DC SHC plateaus
         ax2.axvspan(-1.0, 1.0, color="#104E8B", alpha=0.07)
@@ -148,7 +159,7 @@ def main() -> None:
         ax2.annotate(
             r"Quantized $+2$",
             xy=(0.0, 2.0),
-            xytext=(1.15, 2.12),
+            xytext=(1.20, 2.12),
             fontsize=10,
             color="#104E8B",
             arrowprops={"arrowstyle": "->", "color": "#104E8B", "lw": 0.9},
@@ -164,11 +175,11 @@ def main() -> None:
         ax2.set_xlim(-3.0, 3.0)
         ax2.set_ylim(-0.35, 2.45)
         ax2.set_xlabel(r"Chemical potential $\mu$ (eV)")
-        ax2.set_ylabel(r"$\sigma_{xy}^{z,\mathrm{2D}}$ [$\frac{\hbar}{2e}\frac{e^2}{h}$]")
+        ax2.set_ylabel(r"$\sigma_{xy}^{z}\ (\hbar/2e \cdot e^2/h)$")
         ax2.set_title("(b) DC spin Hall conductivity plateaus")
         ax2.tick_params(which="both", direction="in", top=True, right=True)
         ax2.grid(alpha=0.2)
-        ax2.legend(loc="lower center", fontsize=9.5, frameon=True, facecolor="white", framealpha=0.9, edgecolor="none")
+        apply_legend(ax2, loc="lower center", framed=True, fontsize=9.5)
 
         save(fig, "bhz_shc_dc_plateaus")
 
@@ -185,22 +196,22 @@ def main() -> None:
         fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(7.6, 5.8), sharex=True, layout="constrained")
         for ax in (ax1, ax2):
             ax.axvline(2.0, color="0.45", lw=1.0, ls="--", label=r"Gap edge $2\Delta = 2.0$ eV")
-            ax.axvline(2.4, color="#C71585", lw=1.0, ls=":", label=r"\texttt{ACSHCK} slice $\hbar\omega = 2.4$ eV")
+            ax.axvline(2.4, color="#C71585", lw=1.0, ls=":", label=r"ACSHCK slice ($\hbar\omega = 2.4$ eV)")
             ax.axhline(0.0, color="0.65", lw=0.7)
             ax.tick_params(which="both", direction="in", top=True, right=True)
             ax.grid(alpha=0.2)
 
-        ax1.plot(hw, re_q, color="#104E8B", lw=1.9, label=r"$\mathrm{Re}\,\sigma_{xy}^{z,\mathrm{2D}}(\omega)$")
+        ax1.plot(hw, re_q, color="#104E8B", lw=1.9, label=r"$\mathrm{Re}\,\sigma_{xy}^{z}(\omega)$")
         ax1.scatter([0.0], [re_q[0]], color="#104E8B", s=26, zorder=5)
-        ax1.set_ylabel(r"$\mathrm{Re}\,\sigma_{xy}^{z,\mathrm{2D}}$ [$\frac{\hbar}{2e}\frac{e^2}{h}$]")
+        ax1.set_ylabel(r"$\mathrm{Re}\,\sigma_{xy}^{z}\ (\hbar/2e \cdot e^2/h)$")
         ax1.set_title(r"2D QSH BHZ AC spin Hall conductivity ($\mu=0$, $\eta=0.08$ eV)")
-        ax1.legend(loc="upper right", fontsize=9.5, frameon=True, facecolor="white", framealpha=0.9, edgecolor="none")
+        apply_legend(ax1, loc="upper right", framed=False, fontsize=10)
 
-        ax2.plot(hw, im_q, color="#FF7F24", lw=1.9, label=r"$\mathrm{Im}\,\sigma_{xy}^{z,\mathrm{2D}}(\omega)$")
+        ax2.plot(hw, im_q, color="#FF7F24", lw=1.9, label=r"$\mathrm{Im}\,\sigma_{xy}^{z}(\omega)$")
         ax2.set_xlabel(r"Photon energy $\hbar\omega$ (eV)")
-        ax2.set_ylabel(r"$\mathrm{Im}\,\sigma_{xy}^{z,\mathrm{2D}}$ [$\frac{\hbar}{2e}\frac{e^2}{h}$]")
+        ax2.set_ylabel(r"$\mathrm{Im}\,\sigma_{xy}^{z}\ (\hbar/2e \cdot e^2/h)$")
         ax2.set_xlim(0.0, 6.0)
-        ax2.legend(loc="upper right", fontsize=9.5, frameon=True, facecolor="white", framealpha=0.9, edgecolor="none")
+        apply_legend(ax2, loc="upper right", framed=False, fontsize=10)
 
         save(fig, "bhz_shc_ac_spectrum")
 
@@ -215,32 +226,30 @@ def main() -> None:
         assert n * n == a_dc_k.shape[0]
         kx = a_dc_k[:, 0].reshape(n, n)
         ky = a_dc_k[:, 1].reshape(n, n)
-        # Convert k-integrand in (hbar/2e)*S*m^2 to dimensionless (hbar/2e)*(e^2/h)*Angstrom^2? Keep clean SI*1e22 or (e^2/h)*A^2!
-        # Since integral = (1/A_cell) * sum_k w_k * integrand, and A_cell = 16 A^2 = 16e-20 m^2:
-        # integrand / (E2_OVER_H * 1e-20) has clean units of (hbar/2e)*(e^2/h)*A^2!
+        # Convert k-integrand in (hbar/2e)*S*m^2 to (hbar/2e)*(e^2/h)*Angstrom^2
         scale_k = E2_OVER_H * 1e-20
         z_dc = col_pair(c_dc_k, a_dc_k, "xyz")[0].reshape(n, n) / scale_k
         z_ac_im = col_pair(c_ac_k, a_ac_k, "xyz")[1].reshape(n, n) / scale_k
 
-        fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.0, 4.35), layout="constrained")
+        fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.2, 4.35), layout="constrained")
         vmax1 = float(np.max(np.abs(z_dc)))
         im1 = ax1.pcolormesh(kx, ky, z_dc, cmap="RdBu_r", norm=TwoSlopeNorm(0.0, vmin=-vmax1, vmax=vmax1), shading="auto")
         cb1 = fig.colorbar(im1, ax=ax1, pad=0.02, shrink=0.92)
-        cb1.set_label(r"$\mathrm{Re}\,\mathcal{I}_{xy}^{z}$ [$\frac{\hbar}{2e}\frac{e^2}{h}\,\mathrm{\AA}^2$]")
+        cb1.set_label(r"$\mathrm{Re}\,\mathcal{I}_{xy}^{z}\ (\hbar/2e \cdot e^2/h \cdot \mathrm{\AA}^2)$")
         ax1.set_aspect("equal")
         ax1.set_xlabel(r"$k_x / b_1$")
         ax1.set_ylabel(r"$k_y / b_2$")
-        ax1.set_title(r"(a) \texttt{SHCK} integrand ($\mu = 0$ eV)")
+        ax1.set_title(r"(a) SHCK integrand ($\mu = 0$ eV)")
         ax1.tick_params(which="both", direction="in", top=True, right=True)
 
         vmax2 = float(np.max(np.abs(z_ac_im)))
         im2 = ax2.pcolormesh(kx, ky, z_ac_im, cmap="RdBu_r", norm=TwoSlopeNorm(0.0, vmin=-vmax2, vmax=vmax2), shading="auto")
         cb2 = fig.colorbar(im2, ax=ax2, pad=0.02, shrink=0.92)
-        cb2.set_label(r"$\mathrm{Im}\,\mathcal{I}_{xy}^{z}$ [$\frac{\hbar}{2e}\frac{e^2}{h}\,\mathrm{\AA}^2$]")
+        cb2.set_label(r"$\mathrm{Im}\,\mathcal{I}_{xy}^{z}\ (\hbar/2e \cdot e^2/h \cdot \mathrm{\AA}^2)$")
         ax2.set_aspect("equal")
         ax2.set_xlabel(r"$k_x / b_1$")
         ax2.set_ylabel(r"$k_y / b_2$")
-        ax2.set_title(r"(b) \texttt{ACSHCK} resonance ($\hbar\omega = 2.4$ eV)")
+        ax2.set_title(r"(b) ACSHCK resonance ($\hbar\omega = 2.4$ eV)")
         ax2.tick_params(which="both", direction="in", top=True, right=True)
 
         save(fig, "bhz_shc_kslice_maps")
@@ -260,33 +269,33 @@ def main() -> None:
         mu = a_6f_dc[:, 0]
         hw = a_6f_ac[:, 0]
 
-        fig, axes = plt.subplots(2, 2, figsize=(10.4, 7.2), layout="constrained")
+        fig, axes = plt.subplots(2, 2, figsize=(10.6, 7.3), layout="constrained")
 
         # (a) DC i-type: yxz (T-even)
         ax = axes[0, 0]
-        ax.plot(mu, col_pair(c_fin_dc, a_fin_dc, "yxz")[0] / E2_OVER_H, color="#7A7A7A", lw=1.6, ls=":", label=r"\texttt{defined\_finite\_model} (Full BZ)")
-        ax.plot(mu, col_pair(c_6f_dc, a_6f_dc, "yxz")[0] / E2_OVER_H, color="#104E8B", lw=2.0, label=r"6-op \texttt{complete\_spin\_velocity} (Full BZ)")
+        ax.plot(mu, col_pair(c_fin_dc, a_fin_dc, "yxz")[0] / E2_OVER_H, color="#7A7A7A", lw=1.6, ls=":", label="Defined finite model (Full BZ)")
+        ax.plot(mu, col_pair(c_6f_dc, a_6f_dc, "yxz")[0] / E2_OVER_H, color="#104E8B", lw=2.0, label="6-op complete spin velocity (Full BZ)")
         ax.plot(mu[::3], col_pair(c_6i_dc, a_6i_dc, "yxz")[0][::3] / E2_OVER_H, color="#FF7F24", ls="none", marker="o", ms=3.8, mfc="none", mew=1.1, label=r"6-op $M_x\mathcal{T}$ IBZ (reduced)")
         ax.axhline(0.0, color="0.65", lw=0.7)
         ax.set_xlabel(r"Chemical potential $\mu$ (eV)")
-        ax.set_ylabel(r"$\sigma_{yx}^{z,\mathrm{2D}}$ [$\frac{\hbar}{2e}\frac{e^2}{h}$]")
+        ax.set_ylabel(r"$\sigma_{yx}^{z}\ (\hbar/2e \cdot e^2/h)$")
         ax.set_title(r"(a) DC $\mathcal{T}$-even ($i$-type) $\sigma_{yx}^z$")
         ax.tick_params(which="both", direction="in", top=True, right=True)
         ax.grid(alpha=0.2)
-        ax.legend(loc="best", fontsize=8.8, frameon=True, facecolor="white", framealpha=0.9, edgecolor="none")
+        apply_legend(ax, loc="upper center", framed=False, fontsize=9.5)
 
         # (b) DC c-type: yyz (T-odd)
         ax = axes[0, 1]
-        ax.plot(mu, col_pair(c_fin_dc, a_fin_dc, "yyz")[0] / E2_OVER_H, color="#7A7A7A", lw=1.6, ls=":", label=r"\texttt{defined\_finite\_model} (Full BZ)")
-        ax.plot(mu, col_pair(c_6f_dc, a_6f_dc, "yyz")[0] / E2_OVER_H, color="#3CB371", lw=2.0, label=r"6-op \texttt{complete\_spin\_velocity} (Full BZ)")
+        ax.plot(mu, col_pair(c_fin_dc, a_fin_dc, "yyz")[0] / E2_OVER_H, color="#7A7A7A", lw=1.6, ls=":", label="Defined finite model (Full BZ)")
+        ax.plot(mu, col_pair(c_6f_dc, a_6f_dc, "yyz")[0] / E2_OVER_H, color="#3CB371", lw=2.0, label="6-op complete spin velocity (Full BZ)")
         ax.plot(mu[::3], col_pair(c_6i_dc, a_6i_dc, "yyz")[0][::3] / E2_OVER_H, color="#C71585", ls="none", marker="s", ms=3.5, mfc="none", mew=1.1, label=r"6-op $M_x\mathcal{T}$ IBZ (reduced)")
         ax.axhline(0.0, color="0.65", lw=0.7)
         ax.set_xlabel(r"Chemical potential $\mu$ (eV)")
-        ax.set_ylabel(r"$\sigma_{yy}^{z,\mathrm{2D}}$ [$\frac{\hbar}{2e}\frac{e^2}{h}$]")
+        ax.set_ylabel(r"$\sigma_{yy}^{z}\ (\hbar/2e \cdot e^2/h)$")
         ax.set_title(r"(b) DC $\mathcal{T}$-odd ($c$-type) $\sigma_{yy}^z$")
         ax.tick_params(which="both", direction="in", top=True, right=True)
         ax.grid(alpha=0.2)
-        ax.legend(loc="best", fontsize=8.8, frameon=True, facecolor="white", framealpha=0.9, edgecolor="none")
+        apply_legend(ax, loc="upper right", framed=False, fontsize=9.5)
 
         # (c) AC i-type: yxz (Re and Im)
         ax = axes[1, 0]
@@ -298,11 +307,11 @@ def main() -> None:
         ax.axhline(0.0, color="0.65", lw=0.7)
         ax.set_xlim(0.0, 5.0)
         ax.set_xlabel(r"Photon energy $\hbar\omega$ (eV)")
-        ax.set_ylabel(r"$\sigma_{yx}^{z,\mathrm{2D}}(\omega)$ [$\frac{\hbar}{2e}\frac{e^2}{h}$]")
+        ax.set_ylabel(r"$\sigma_{yx}^{z}(\omega)\ (\hbar/2e \cdot e^2/h)$")
         ax.set_title(r"(c) AC $\mathcal{T}$-even ($i$-type) $\sigma_{yx}^z(\omega)$")
         ax.tick_params(which="both", direction="in", top=True, right=True)
         ax.grid(alpha=0.2)
-        ax.legend(loc="best", fontsize=8.4, frameon=True, facecolor="white", framealpha=0.9, edgecolor="none")
+        apply_legend(ax, loc="upper left", framed=False, fontsize=9.5)
 
         # (d) AC c-type: yyz (Re and Im)
         ax = axes[1, 1]
@@ -314,11 +323,11 @@ def main() -> None:
         ax.axhline(0.0, color="0.65", lw=0.7)
         ax.set_xlim(0.0, 5.0)
         ax.set_xlabel(r"Photon energy $\hbar\omega$ (eV)")
-        ax.set_ylabel(r"$\sigma_{yy}^{z,\mathrm{2D}}(\omega)$ [$\frac{\hbar}{2e}\frac{e^2}{h}$]")
+        ax.set_ylabel(r"$\sigma_{yy}^{z}(\omega)\ (\hbar/2e \cdot e^2/h)$")
         ax.set_title(r"(d) AC $\mathcal{T}$-odd ($c$-type) $\sigma_{yy}^z(\omega)$")
         ax.tick_params(which="both", direction="in", top=True, right=True)
         ax.grid(alpha=0.2)
-        ax.legend(loc="best", fontsize=8.4, frameon=True, facecolor="white", framealpha=0.9, edgecolor="none")
+        apply_legend(ax, loc="upper right", framed=False, fontsize=9.5)
 
         save(fig, "bhz_magnetic_6op_dual_channel")
 

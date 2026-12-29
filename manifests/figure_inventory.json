@@ -793,73 +793,73 @@
     },
     {
       "path": "examples/18_spin_hall_conductivity/figures/bhz_magnetic_6op_dual_channel.pdf",
-      "bytes": 91838,
-      "sha256": "5953c9f8a2adfb30bf60837bc2dc834977e469e14fb0d4c71777dc181c5d2a85"
+      "bytes": 87963,
+      "sha256": "d24224a617aec6c8721b6d2d1d2586bceb2ee04320c344eea455fde51249fd6f"
     },
     {
       "path": "examples/18_spin_hall_conductivity/figures/bhz_magnetic_6op_dual_channel.png",
-      "bytes": 1286692,
-      "sha256": "7a5a3801d616f16add62e2d96cd1d31abc7639db3b2e2ef32deae281a4e3dea1"
+      "bytes": 1357789,
+      "sha256": "458dbe4b6108cd2eab768b69d4abddf6cb771d0bc49efa7e5c1759cb5a3770f9"
     },
     {
       "path": "examples/18_spin_hall_conductivity/figures/bhz_shc_ac_spectrum.pdf",
-      "bytes": 80618,
-      "sha256": "3123d6be7e61daab851420b1f7b3dc62d8168e69a1804f7f7b230833f7b9c182"
+      "bytes": 77673,
+      "sha256": "85d0ec2c28a33244a9c5e206c3f59d4cf44cb766bc243402e115b05b8b545d07"
     },
     {
       "path": "examples/18_spin_hall_conductivity/figures/bhz_shc_ac_spectrum.png",
-      "bytes": 523777,
-      "sha256": "3ee844a469361ee57e8048869704ba197d3ed52837f53aa83ceff7bd5cfd5dca"
+      "bytes": 546776,
+      "sha256": "336d0d13191ab4b0a05705c9a9abe8cdf340143ed516e24f05569c6d818f45fa"
     },
     {
       "path": "examples/18_spin_hall_conductivity/figures/bhz_shc_dc_plateaus.pdf",
-      "bytes": 80285,
-      "sha256": "41d8d78544e278afb2e59572f4667b702b59b5b061081de750275143ff69dc3c"
+      "bytes": 80587,
+      "sha256": "79991f708ca9576898b9b9411384b1a0d9739d00437d865f005d214d272b39ae"
     },
     {
       "path": "examples/18_spin_hall_conductivity/figures/bhz_shc_dc_plateaus.png",
-      "bytes": 712661,
-      "sha256": "53c11fa35d3832d4aaf37e19c8d09228675fcf6eae0b4cffc35163fe59bf6fb7"
+      "bytes": 731031,
+      "sha256": "d1551d7e66adf9cbab7af1cf6e77a7324089e119e63aa2688d79bd2cb9b00050"
     },
     {
       "path": "examples/18_spin_hall_conductivity/figures/bhz_shc_kslice_maps.pdf",
-      "bytes": 283792,
-      "sha256": "984af6ab061e765db117c9ebb895ed468404cb37883ca2c74d1801094c430229"
+      "bytes": 282347,
+      "sha256": "b0405c0cda728ae0bc866c14fe3849c00a7481348226396e214990ce25c0b38b"
     },
     {
       "path": "examples/18_spin_hall_conductivity/figures/bhz_shc_kslice_maps.png",
-      "bytes": 360729,
-      "sha256": "d00cd0f030a504c6b955938f53eac56d95c82b0d900112e4bfe0dbc0513e9658"
+      "bytes": 426388,
+      "sha256": "43b02e3c722ec5cf47f40e6b24f0d6c57e2d73aec940d33d585fed70a726171d"
     },
     {
       "path": "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.pdf",
-      "bytes": 114075,
-      "sha256": "02b38975950c90aa44255a56a50ba5ac8af9ab719c829b80e1c0018273a9a7b8"
+      "bytes": 110165,
+      "sha256": "75248050d00873fe18b2c6821d3b1e846d6d9b6531400fe69f84ef698a01b1bc"
     },
     {
       "path": "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.png",
-      "bytes": 1773031,
-      "sha256": "3ab19012739f55b7c2bce92caa41ef8856e80fcfcaae9391919708c45df2ab52"
+      "bytes": 1731731,
+      "sha256": "26b54edac185d98ee4c3806c090d9ecb973ab1e7cd5ed06119f69f8b51f1203b"
     },
     {
       "path": "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.pdf",
-      "bytes": 115023,
-      "sha256": "c5bfc8d63a58303f76fb9d79cdc33192dd8184e237b1dfcb67bfac013058a5ce"
+      "bytes": 109181,
+      "sha256": "30f73f2f628c1c4380813b080b7e4cccd13da8ef6faf6fd89bc1328c21328f8b"
     },
     {
       "path": "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.png",
-      "bytes": 595980,
-      "sha256": "6bcfd1c19c25cc01373bd941a6752bc86200cf5c0974a54ce155231ef21c4a24"
+      "bytes": 618251,
+      "sha256": "81ee0e4a56c77913cfdbeadd31e2c1e16d3f6517a151eeec7f47b67ff17a6510"
     },
     {
       "path": "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.pdf",
-      "bytes": 78119,
-      "sha256": "614898c3e588e13c6291d8f322fe78df86e3bea4893a5be3040ba0820e5d97c7"
+      "bytes": 77990,
+      "sha256": "83ac97d8630814975bf8b6b31dc792c8f35abdfaaffc620c930c7485c4c20cc7"
     },
     {
       "path": "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.png",
-      "bytes": 502254,
-      "sha256": "8c7dec525426f623e98ef721ebbb5a7c40f27e4ac39e8399286a3489e7e03a6a"
+      "bytes": 522978,
+      "sha256": "730637aed9bd48706f7478ec4c07097308704be83ac14e3d5a58e0c340fe791b"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Installing the unified GeS and Fe material data
 
-The 154-input suite contains 97 material inputs (54 reference, 43 smoke). They use exactly four logical model files and four bindings: one GeS pair and one Fe pair, 7,196,026,439 scientific bytes. Models/operators are format 3.0 copies with retained physical-array provenance; see [asset identities](ASSETS.md), [requirements](../manifests/material_requirements.json) and [data citation](../DATA_CITATION.cff).
+The 174-input suite contains 97 GeS/Fe material inputs (54 reference, 43 smoke) and 77 self-contained inputs. The material inputs use exactly four logical model files and four bindings: one GeS pair and one Fe pair, 7,196,026,439 scientific bytes. Models/operators are format 3.0 copies with retained physical-array provenance; see [asset identities](ASSETS.md), [requirements](../manifests/material_requirements.json) and [data citation](../DATA_CITATION.cff).
 
 The material numerical files are licensed **CC BY 4.0** by **Zhuocheng Lu**. Each family archive includes `LICENSE_DATA.md` and `DATA_CITATION.cff` beside its two model files. The license does not include tutorial code or third-party paper references. [Exact license scope](../LICENSE_DATA.md).
 

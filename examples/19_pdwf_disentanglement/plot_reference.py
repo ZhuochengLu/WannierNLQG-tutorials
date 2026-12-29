@@ -12,6 +12,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
+def apply_legend(ax, *, loc: str = "best", framed: bool = False, fontsize: float = 9.5, ncol: int = 1):
+    """Apply nlqg_figure.py legend styling (frameless in whitespace; thin gray frame over curves/shading)."""
+    if not framed:
+        return ax.legend(loc=loc, fontsize=fontsize, ncol=ncol, frameon=False)
+    leg = ax.legend(loc=loc, fontsize=fontsize, ncol=ncol, frameon=True, fancybox=True, framealpha=0.92)
+    frame = leg.get_frame()
+    frame.set_facecolor("white")
+    frame.set_edgecolor("0.25")
+    frame.set_linewidth(0.8)
+    return leg
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
@@ -68,7 +80,7 @@ def main() -> None:
         pvals = proj[:, 3]
 
         fig, (ax1, ax2) = plt.subplots(
-            1, 2, figsize=(10.2, 4.4), gridspec_kw={"width_ratios": [1.3, 1.0]}, layout="constrained"
+            1, 2, figsize=(10.4, 4.45), gridspec_kw={"width_ratios": [1.3, 1.0]}, layout="constrained"
         )
 
         # (a) Projectability vs energy
@@ -95,7 +107,7 @@ def main() -> None:
         ax1.set_ylabel(r"$E_{n\mathbf{k}} - E_{\mathrm{VBM}}$ (eV)")
         ax1.set_title(r"(a) Band projectability on $4\times 4\times 4$ Si mesh")
         ax1.tick_params(which="both", direction="in", top=True, right=True)
-        ax1.legend(loc="lower left", fontsize=8.4, ncol=1, frameon=True, facecolor="white", framealpha=0.92, edgecolor="none")
+        apply_legend(ax1, loc="lower left", framed=True, fontsize=9.5)
 
         # (b) Histogram & 3-class multi-Otsu split
         p_clamped = np.clip(pvals, 0.0, 1.0)
@@ -108,11 +120,11 @@ def main() -> None:
         ax2.axvline(pmax_auto, color="#2E8B57", lw=1.5, ls="--", label=rf"Multi-Otsu $p_{{\max}} = {pmax_auto:.6f}$")
         ax2.set_xlim(-0.02, 1.02)
         ax2.set_xlabel(r"Clamped projectability $p_{n\mathbf{k}} \in [0, 1]$")
-        ax2.set_ylabel("State count ($16 \\times 64 = 1024$)")
+        ax2.set_ylabel(r"State count ($16 \times 64 = 1024$)")
         ax2.set_title(r"(b) Three-class multi-Otsu threshold partition")
         ax2.tick_params(which="both", direction="in", top=True, right=True)
         ax2.grid(axis="y", alpha=0.2)
-        ax2.legend(loc="upper center", fontsize=9.0, frameon=True, facecolor="white", framealpha=0.92, edgecolor="none")
+        apply_legend(ax2, loc="upper center", framed=True, fontsize=9.5)
 
         save(fig, "si_pdwf_projectability_otsu")
 
@@ -130,11 +142,11 @@ def main() -> None:
         b_wide = np.loadtxt(track("si_standard_wide_bands.dat"), comments="#")[:, 4:12]
         b_man = np.loadtxt(track("si_standard_manual_bands.dat"), comments="#")[:, 4:12]
 
-        fig, axes = plt.subplots(1, 3, figsize=(11.4, 4.4), sharey=True, layout="constrained")
+        fig, axes = plt.subplots(1, 3, figsize=(11.4, 4.45), sharey=True, layout="constrained")
         panels = [
-            (axes[0], b_wide, "#C71585", r"(a) Standard SMV (wide window)", "si_standard_wide"),
-            (axes[1], b_man, "#FF7F24", r"(b) Standard SMV (manual window)", "si_standard_manual"),
-            (axes[2], b_auto, "#104E8B", r"(c) PDWF (\texttt{dis\_proj\_auto = true})", "si_pdwf_auto"),
+            (axes[0], b_wide, "#C71585", "(a) Standard SMV (wide window)", "si_standard_wide"),
+            (axes[1], b_man, "#FF7F24", "(b) Standard SMV (manual window)", "si_standard_manual"),
+            (axes[2], b_auto, "#104E8B", "(c) PDWF (auto Otsu)", "si_pdwf_auto"),
         ]
         for ax, tb_bands, color, title, key in panels:
             for b in range(16):
@@ -143,7 +155,6 @@ def main() -> None:
                 ax.plot(kdist, tb_bands[:, b], color=color, lw=1.35, ls="--", label="Wannier TB" if b == 0 else None)
             for tk in ticks[1:-1]:
                 ax.axvline(tk, color="0.78", lw=0.75)
-            ax.axhspan(-13.0, 2.0, color=color, alpha=0.045)
             ax.axhline(0.0, color="0.5", lw=0.7, ls=":")
             ax.axhline(2.0, color="0.5", lw=0.7, ls=":")
             err = summary["routes"][key]["band_errors"]
@@ -155,16 +166,22 @@ def main() -> None:
                 + f"{err['near_vbm_plus_2ev_rms_mev']:.1f} meV",
                 transform=ax.transAxes,
                 va="top",
-                fontsize=8.6,
-                bbox={"boxstyle": "round,pad=0.25", "facecolor": "white", "alpha": 0.9, "edgecolor": "0.8"},
+                fontsize=9.5,
+                bbox={
+                    "boxstyle": "round,pad=0.3",
+                    "facecolor": "white",
+                    "alpha": 0.92,
+                    "edgecolor": "0.25",
+                    "linewidth": 0.8,
+                },
             )
             ax.set_xticks(ticks)
             ax.set_xticklabels(tlabels)
             ax.set_xlim(ticks[0], ticks[-1])
             ax.set_ylim(-12.8, 12.2)
-            ax.set_title(title, fontsize=11.5)
+            ax.set_title(title, fontsize=12)
             ax.tick_params(which="both", direction="in", top=True, right=True)
-            ax.legend(loc="lower right", fontsize=8.8, frameon=True, facecolor="white", framealpha=0.92, edgecolor="none")
+            apply_legend(ax, loc="lower right", framed=True, fontsize=9.5)
 
         axes[0].set_ylabel(r"$E - E_{\mathrm{VBM}}$ (eV)")
         save(fig, "si_pdwf_band_comparison")
@@ -188,7 +205,7 @@ def main() -> None:
 
         x = np.arange(len(order))
         w = 0.52
-        fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.2, 4.35), layout="constrained")
+        fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.4, 4.4), layout="constrained")
 
         # (a) Stacked spreads
         ax1.bar(x, omega_i, width=w, color="#104E8B", label=r"Gauge-invariant $\Omega_I$")
@@ -196,29 +213,29 @@ def main() -> None:
         for i, tot in enumerate(omega_tot):
             ax1.text(x[i], tot + 0.65, f"{tot:.2f}", ha="center", va="bottom", fontsize=9.5)
         ax1.set_xticks(x)
-        ax1.set_xticklabels(labels, fontsize=10)
+        ax1.set_xticklabels(labels)
         ax1.set_ylim(0.0, max(omega_tot) * 1.25)
-        ax1.set_ylabel(r"Total spread $\Omega$ ($\mathrm{\AA}^2$)")
+        ax1.set_ylabel(r"Total spread $\Omega\ (\mathrm{\AA}^2)$")
         ax1.set_title(r"(a) Wannier spread decomposition ($N_w = 8$)")
         ax1.tick_params(which="both", direction="in", top=True, right=True)
         ax1.grid(axis="y", alpha=0.2)
-        ax1.legend(loc="upper left", fontsize=9.2, frameon=True, facecolor="white", framealpha=0.92, edgecolor="none")
+        apply_legend(ax1, loc="upper left", framed=False, fontsize=9.5)
 
         # (b) Band RMS errors
         w2 = 0.34
         ax2.bar(x - w2 / 2, val_rms, width=w2, color="#3CB371", label="Valence (bands $1$--$4$)")
         ax2.bar(x + w2 / 2, near2_rms, width=w2, color="#C71585", label=r"Near-gap ($E \le E_{\mathrm{VBM}} + 2$ eV)")
         for i in range(len(order)):
-            ax2.text(x[i] - w2 / 2, val_rms[i] + max(near2_rms) * 0.018, f"{val_rms[i]:.1f}", ha="center", va="bottom", fontsize=8.5)
-            ax2.text(x[i] + w2 / 2, near2_rms[i] + max(near2_rms) * 0.018, f"{near2_rms[i]:.1f}", ha="center", va="bottom", fontsize=8.5)
+            ax2.text(x[i] - w2 / 2, val_rms[i] + max(near2_rms) * 0.018, f"{val_rms[i]:.1f}", ha="center", va="bottom", fontsize=9.5)
+            ax2.text(x[i] + w2 / 2, near2_rms[i] + max(near2_rms) * 0.018, f"{near2_rms[i]:.1f}", ha="center", va="bottom", fontsize=9.5)
         ax2.set_xticks(x)
-        ax2.set_xticklabels(labels, fontsize=10)
+        ax2.set_xticklabels(labels)
         ax2.set_ylim(0.0, max(near2_rms) * 1.24)
         ax2.set_ylabel("Band interpolation RMS error (meV)")
-        ax2.set_title(r"(b) Interpolated band accuracy vs QE DFT")
+        ax2.set_title("(b) Interpolated band accuracy vs QE DFT")
         ax2.tick_params(which="both", direction="in", top=True, right=True)
         ax2.grid(axis="y", alpha=0.2)
-        ax2.legend(loc="upper right", fontsize=9.0, frameon=True, facecolor="white", framealpha=0.9, edgecolor="none")
+        apply_legend(ax2, loc="upper right", framed=False, fontsize=9.5)
 
         save(fig, "si_pdwf_spread_and_errors")
 

@@ -54,11 +54,11 @@
               ]
             ],
             "label": [
-              "\u0393",
+              "Γ",
               "X",
               "S",
               "Y",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -4624,11 +4624,11 @@
               ]
             ],
             "label": [
-              "\u0393",
+              "Γ",
               "H",
               "P",
               "N",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -7180,10 +7180,10 @@
             ],
             "label": [
               "L",
-              "\u0393",
+              "Γ",
               "X",
               "K",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -7246,10 +7246,10 @@
             ],
             "label": [
               "L",
-              "\u0393",
+              "Γ",
               "X",
               "K",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -7312,10 +7312,10 @@
             ],
             "label": [
               "L",
-              "\u0393",
+              "Γ",
               "X",
               "K",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -7378,10 +7378,10 @@
             ],
             "label": [
               "L",
-              "\u0393",
+              "Γ",
               "X",
               "K",
-              "\u0393"
+              "Γ"
             ]
           }
         },
@@ -14804,7 +14804,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_dc_plateaus.png": "d1551d7e66adf9cbab7af1cf6e77a7324089e119e63aa2688d79bd2cb9b00050",
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_dc_plateaus.pdf": "79991f708ca9576898b9b9411384b1a0d9739d00437d865f005d214d272b39ae"
+      }
     },
     {
       "id": "bhz_shc_ac_spectrum",
@@ -14835,7 +14839,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_ac_spectrum.png": "336d0d13191ab4b0a05705c9a9abe8cdf340143ed516e24f05569c6d818f45fa",
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_ac_spectrum.pdf": "85d0ec2c28a33244a9c5e206c3f59d4cf44cb766bc243402e115b05b8b545d07"
+      }
     },
     {
       "id": "bhz_shc_kslice_maps",
@@ -14869,7 +14877,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_kslice_maps.png": "43b02e3c722ec5cf47f40e6b24f0d6c57e2d73aec940d33d585fed70a726171d",
+        "examples/18_spin_hall_conductivity/figures/bhz_shc_kslice_maps.pdf": "b0405c0cda728ae0bc866c14fe3849c00a7481348226396e214990ce25c0b38b"
+      }
     },
     {
       "id": "bhz_magnetic_6op_dual_channel",
@@ -14911,7 +14923,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/18_spin_hall_conductivity/figures/bhz_magnetic_6op_dual_channel.png": "458dbe4b6108cd2eab768b69d4abddf6cb771d0bc49efa7e5c1759cb5a3770f9",
+        "examples/18_spin_hall_conductivity/figures/bhz_magnetic_6op_dual_channel.pdf": "d24224a617aec6c8721b6d2d1d2586bceb2ee04320c344eea455fde51249fd6f"
+      }
     },
     {
       "id": "si_pdwf_projectability_otsu",
@@ -14944,7 +14960,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.png": "81ee0e4a56c77913cfdbeadd31e2c1e16d3f6517a151eeec7f47b67ff17a6510",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_projectability_otsu.pdf": "30f73f2f628c1c4380813b080b7e4cccd13da8ef6faf6fd89bc1328c21328f8b"
+      }
     },
     {
       "id": "si_pdwf_band_comparison",
@@ -14985,7 +15005,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.png": "26b54edac185d98ee4c3806c090d9ecb973ab1e7cd5ed06119f69f8b51f1203b",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_band_comparison.pdf": "75248050d00873fe18b2c6821d3b1e846d6d9b6531400fe69f84ef698a01b1bc"
+      }
     },
     {
       "id": "si_pdwf_spread_and_errors",
@@ -15022,7 +15046,11 @@
       "retained_legacy_case_builders": [],
       "case_association_method": "EXACT_V130_EXECUTION",
       "calculation_reproduction_status": "EXECUTED_WITH_WANNIERNLQG_1.3.0",
-      "data_formats": {}
+      "data_formats": {},
+      "figure_sha256": {
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.png": "730637aed9bd48706f7478ec4c07097308704be83ac14e3d5a58e0c340fe791b",
+        "examples/19_pdwf_disentanglement/figures/si_pdwf_spread_and_errors.pdf": "83ac97d8630814975bf8b6b31dc792c8f35abdfaaffc620c930c7485c4c20cc7"
+      }
     }
   ]
 }
