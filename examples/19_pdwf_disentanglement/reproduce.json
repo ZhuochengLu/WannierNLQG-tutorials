@@ -401,6 +401,11 @@
     "effective_config_file": "examples/19_pdwf_disentanglement/data/si_pdwf_auto_effective_config.toml",
     "effective_config_sha256": "a293f7062fddfccf28d28577f2e7ba35e76fd4effa31d91d8674713866b1a5c7",
     "summary_file": "examples/19_pdwf_disentanglement/data/pdwf_comparison_summary.json",
-    "summary_sha256": "256fcf9fd60a208c0b72eb595102a1121f78ffbf036bfa334c83b9da0e1fabaf"
+    "summary_sha256": "256fcf9fd60a208c0b72eb595102a1121f78ffbf036bfa334c83b9da0e1fabaf",
+    "final_verified_archive_sha256": "32b49b357c50550895a17ef40ab922a5ba60f3e402689257f205291bdc7705fd",
+    "final_verified_release_tree_sha256": "c3947b136d3dffb1c872be6b20a70dda2b44fd765c895202407c3fae6a031030",
+    "final_verified_source_manifest_sha256": "943e32caa64f400a3efeda8a9f763ae1f9f3e4f69870d940da066a68432a9bb9",
+    "final_verification_status": "SMOKE_AND_INPUT_CHECK_PASS",
+    "final_verification_scope": "Isolated Julia 1.13.0 (system OpenMPI 5.0.8, native HDF5) run of test/current_inputs.jl --run (174/174 parses, Ch 13-19 7/7 SMALL_RUN PASS including si_pdwf_auto_bands) and test/smoke.jl (Ch 19 1/1 PASS) against final sealed public archive 32b49b35...; delta from dad50c1f... is limited to multi-unit precompilation splitting and Julia 1.10/1.11/1.13.0 CI guards with zero physics, numerical, public API, or output-schema changes."
   }
 }
