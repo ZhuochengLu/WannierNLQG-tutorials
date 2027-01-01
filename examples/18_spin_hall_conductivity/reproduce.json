@@ -439,10 +439,17 @@
     "source_manifest_sha256": "e29b1caadc5b51d88f80937374d1ff6f9643ac49b32ee02590c3e112174aec6b",
     "summary_file": "examples/18_spin_hall_conductivity/data/ch18_summary.json",
     "summary_sha256": "6d8d42657c05f59737e4f5e4dbaf9851de36994c97a5ea746f0e7b5c6ec2e154",
-    "final_verified_archive_sha256": "32b49b357c50550895a17ef40ab922a5ba60f3e402689257f205291bdc7705fd",
-    "final_verified_release_tree_sha256": "c3947b136d3dffb1c872be6b20a70dda2b44fd765c895202407c3fae6a031030",
-    "final_verified_source_manifest_sha256": "943e32caa64f400a3efeda8a9f763ae1f9f3e4f69870d940da066a68432a9bb9",
+    "final_verified_archive_sha256": "3121ffd969ca704b010b34fdad17759d044c78276a7a0126d0aeb0ba158fec7c",
+    "final_verified_release_tree_sha256": "5e4314065526c32057cfaaf787f5e15fbf63072a04d20cc04d4a3c3f3b5fb82f",
+    "final_verified_source_manifest_sha256": "1903d8062a2742f8ef904cb46263605c1f2e4914d06919c59d4020810235850d",
+    "final_verified_public_commit_sha": "77845e132c98ec8371e8759caa2ef7ac3ee3f9b3",
+    "final_verified_github_release_url": "https://github.com/ZhuochengLu/WannierNLQG/releases/tag/v1.3.0",
+    "final_verified_ci_run_id": 53002842128,
+    "final_verified_tag_release_gate_run_id": 53071645722,
+    "intermediate_verified_archive_sha256": "32b49b357c50550895a17ef40ab922a5ba60f3e402689257f205291bdc7705fd",
+    "intermediate_verified_release_tree_sha256": "c3947b136d3dffb1c872be6b20a70dda2b44fd765c895202407c3fae6a031030",
+    "intermediate_verified_source_manifest_sha256": "943e32caa64f400a3efeda8a9f763ae1f9f3e4f69870d940da066a68432a9bb9",
     "final_verification_status": "SMOKE_AND_INPUT_CHECK_PASS",
-    "final_verification_scope": "Isolated Julia 1.13.0 (system OpenMPI 5.0.8, native HDF5) run of test/current_inputs.jl --run (174/174 parses, Ch 13-19 7/7 SMALL_RUN PASS including bhz_magnetic_6op_ibz) and test/smoke.jl (Ch 18 6/6 PASS) against final sealed public archive 32b49b35...; delta from dad50c1f... is limited to multi-unit precompilation splitting and Julia 1.10/1.11/1.13.0 CI guards with zero physics, numerical, public API, or output-schema changes."
+    "final_verification_scope": "Isolated Julia 1.13.0 run (strict Pkg.precompile, DeltaSwapouts = 0) of test/current_inputs.jl --run (174/174 parses, Ch 13-19 7/7 SMALL_RUN PASS including bhz_magnetic_6op_ibz) and test/smoke.jl (Ch 18 6/6 PASS) against published R4 release archive 3121ffd9... (public commit 77845e13..., GitHub Release v1.3.0, CI Run 53002842128 10/10 PASS, tag-release-gate Run 53071645722 PASS); preserves full dad50c1f -> 32b49b35 -> 3121ffd9 audit chain covering only multi-unit precompilation splitting, Julia 1.10/1.11/1.13.0 CI/HDF5/test portability fixes, a 1-line doc macro fix, and precompile-time MPI guards with zero physics, numerical, public API, or output-schema changes."
   }
 }
